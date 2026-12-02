@@ -1,4 +1,6 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+IONOS Group SE,40034206,DE000A3E00M1,"Reich, Dr. Jens-Christian",Vorstand,Aktie,Sonstiges,"35,76 EUR","2.206.070,16 EUR",2026-12-02,2026-12-01,,2026-12-02 11:29:02,35.76,EUR,2206070.16,2026-12-02 11:43:37
+MTU Aero Engines AG,40003079,DE000A0D9PT0,"Garcia Vila, Katja",Vorstand,Aktie,Kauf,"337,10 EUR","99.781,60 EUR",2026-12-01,2026-11-30,,2026-12-02 11:24:00,337.1,EUR,99781.6,2026-12-02 11:43:37
 GEA Group Aktiengesellschaft,10100015,DE0006602006,"Klebert, Stefan",Vorstand,Aktie,Verkauf,"70,10 EUR","3.575.100,00 EUR",2026-12-01,2026-11-30,Xetra,2026-12-01 10:58:18,70.1,EUR,3575100.0,2026-12-01 11:13:50
 Zalando SE,40022503,DE000ZAL1111,Aktieselskabet af 1.2.2017,in enger Beziehung,Aktie,Kauf,"29,27 EUR","174.737,50 EUR",2026-11-30,2026-11-26,CBOE EUROPE – DXE PERIODIC (NL),2026-11-30 15:42:36,29.27,EUR,174737.5,2026-11-30 16:13:38
 Springer Nature AG & Co. KGaA,40026865,DE000SPG1003,"Somlo, Patric",Sonstige Führungsperson,Aktie,Kauf,"21,10 EUR","1.499.999,00 EUR",2026-11-30,2026-11-25,,2026-11-30 15:42:36,21.1,EUR,1499999.0,2026-11-30 16:13:38
