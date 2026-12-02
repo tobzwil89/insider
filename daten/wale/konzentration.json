@@ -1,12 +1,12 @@
 {
- "geladen": "2026-12-02T01:48+00:00",
+ "geladen": "2026-12-02T13:50+00:00",
  "quelle": "FraudCoins.com (2026). On-chain holder-concentration dataset. https://fraudcoins.com/data/ (CC BY 4.0)",
  "coins": {
   "AAVE": {
    "top10_pct": 20.9,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "AMP": {
    "top10_pct": 35.4,
@@ -15,10 +15,10 @@
    "gemessen": "2026-11-25"
   },
   "ARB": {
-   "top10_pct": 16.2,
+   "top10_pct": 15.1,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "CYBER": {
    "top10_pct": 62,
@@ -30,49 +30,49 @@
    "top10_pct": 23.3,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "FET": {
-   "top10_pct": 42.3,
+   "top10_pct": 42.2,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "FLOKI": {
-   "top10_pct": 10.1,
+   "top10_pct": 10.3,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "GRT": {
    "top10_pct": 27.8,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "MAGIC": {
-   "top10_pct": 6.4,
+   "top10_pct": 7.3,
    "auffaellig": false,
    "schwelle_pct": 70,
-   "gemessen": "2026-11-21"
+   "gemessen": "2026-12-02"
   },
   "PEPE": {
    "top10_pct": 20.5,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "POL": {
    "top10_pct": 12.7,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "SHIB": {
    "top10_pct": 12.1,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "TURBO": {
    "top10_pct": 17.9,
@@ -84,13 +84,13 @@
    "top10_pct": 22.3,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   },
   "WLFI": {
-   "top10_pct": 84,
+   "top10_pct": 84.5,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-11-30"
+   "gemessen": "2026-12-02"
   }
  }
 }
