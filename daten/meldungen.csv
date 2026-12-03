@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+RATIONAL Aktiengesellschaft,40002239,DE0007010803,"Graser, Nikolas",in enger Beziehung,Aktie,Kauf,"629,37 EUR","4.776.901,00 EUR",2026-12-02,2026-11-30,Xetra,2026-12-03 10:24:42,629.37,EUR,4776901.0,2026-12-03 10:43:45
 IONOS Group SE,40034206,DE000A3E00M1,"Reich, Dr. Jens-Christian",Vorstand,Aktie,Sonstiges,"35,76 EUR","2.206.070,16 EUR",2026-12-02,2026-12-01,,2026-12-02 11:29:02,35.76,EUR,2206070.16,2026-12-02 11:43:37
 MTU Aero Engines AG,40003079,DE000A0D9PT0,"Garcia Vila, Katja",Vorstand,Aktie,Kauf,"337,10 EUR","99.781,60 EUR",2026-12-01,2026-11-30,,2026-12-02 11:24:00,337.1,EUR,99781.6,2026-12-02 11:43:37
 GEA Group Aktiengesellschaft,10100015,DE0006602006,"Klebert, Stefan",Vorstand,Aktie,Verkauf,"70,10 EUR","3.575.100,00 EUR",2026-12-01,2026-11-30,Xetra,2026-12-01 10:58:18,70.1,EUR,3575100.0,2026-12-01 11:13:50
