@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+KION GROUP AG,40020514,DE000KGX8881,"Larsson, Hans Michael",Vorstand,Aktie,Kauf,"33,52 USD","198.200,80 USD",2026-12-04,2026-12-02,,2026-12-04 14:28:59,33.52,USD,198200.8,2026-12-04 14:43:40
 Zalando SE,40022503,DE000ZAL1111,Aktieselskabet af 1.2.2017,in enger Beziehung,Aktie,Kauf,"28,96 EUR","21.314,56 EUR",2026-12-04,2026-12-01,TURQUOISE EUROPE - DARK,2026-12-04 12:15:21,28.96,EUR,21314.56,2026-12-04 12:43:41
 Zalando SE,40022503,DE000ZAL1111,Aktieselskabet af 1.2.2017,in enger Beziehung,Aktie,Kauf,"28,98 EUR","500.865,74 EUR",2026-12-04,2026-12-01,XETRA - REGULIERTER MARKT,2026-12-04 12:13:38,28.98,EUR,500865.74,2026-12-04 12:43:41
 Zalando SE,40022503,DE000ZAL1111,Aktieselskabet af 1.2.2017,in enger Beziehung,Aktie,Kauf,"28,91 EUR","23.068,38 EUR",2026-12-04,2026-12-01,TURQUOISE EUROPE – LIT ORDER BOOK,2026-12-04 12:13:38,28.91,EUR,23068.38,2026-12-04 12:43:41
