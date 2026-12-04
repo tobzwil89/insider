@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Infineon Technologies AG,40001924,DE0006231004,"Trautwein, Stefan",Aufsichtsrat,Aktie,Sonstiges,"44,50 EUR","78.446,73 EUR",2026-12-03,2026-12-03,,2026-12-04 08:08:29,44.5,EUR,78446.73,2026-12-04 08:43:34
 Infineon Technologies AG,40001924,DE0006231004,"Trautwein, Stefan",Aufsichtsrat,Aktie,Sonstiges,"44,50 EUR","37.821,74 EUR",2026-12-03,2026-12-03,Xetra,2026-12-04 08:05:31,44.5,EUR,37821.74,2026-12-04 08:13:37
 Infineon Technologies AG,40001924,DE0006231004,"Hanebeck, Jochen",Vorstand,Aktie,Sonstiges,"44,50 EUR","850.410,59 EUR",2026-12-03,2026-12-03,,2026-12-04 08:05:31,44.5,EUR,850410.59,2026-12-04 08:13:37
 Infineon Technologies AG,40001924,DE0006231004,"Hanebeck, Jochen",Vorstand,Aktie,Sonstiges,"44,50 EUR","410.432,57 EUR",2026-12-03,2026-12-03,Xetra,2026-12-04 08:05:31,44.5,EUR,410432.57,2026-12-04 08:13:37
