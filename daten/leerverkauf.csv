@@ -752,7 +752,6 @@ de,Bayerische Motoren Werke Aktiengesellschaft,DE0005190003,"Two Sigma Investmen
 de,Bechtle Aktiengesellschaft,DE0005158703,AKO Capital LLP,False,0.61,2026-11-24,https://www.quivad.com/action/bechtle-aktiengesellschaft
 de,Beiersdorf Aktiengesellschaft,DE0005200000,Ilex Capital Partners (UK) LLP,False,0.62,2026-12-02,https://www.quivad.com/action/beiersdorf-aktiengesellschaft
 de,Bigbearai Holdings INC,US08975B1098,Jupiter Asset Management Limited,False,2.1,2026-08-04,https://www.quivad.com/action/bigbearai-holdings-inc
-de,Biora Therapeutics Inc,US74319F4046,Squarepoint Ops LLC,False,0.89,2024-12-05,https://www.quivad.com/action/biora-therapeutics-inc
 de,Brenntag SE,DE000A1DAHH0,"BlackRock Advisors, LLC",False,0.7,2026-11-20,https://www.quivad.com/action/brenntag-se
 de,CEWE Stiftung & Co. KGaA,DE0005403901,Citadel Advisors LLC,False,0.8,2026-11-18,https://www.quivad.com/action/cewe-stiftung-co-kgaa
 de,CTS Eventim AG & Co. KGaA,DE0005470306,"AQR Capital Management, LLC",False,1.09,2026-11-30,https://www.quivad.com/action/cts-eventim-ag-co-kgaa
@@ -1051,7 +1050,6 @@ dk,Zealand Pharma A/S,DK0060257814,"D. E. Shaw & Co., L.P.",False,0.59,2026-09-2
 es,"Acciona, S.A.",ES0125220311,BlackRock Investment Management (UK) Limited,False,0.62,2026-08-04,https://www.quivad.com/action/acciona-s-a
 es,"Acerinox, S.A.",ES0132105018,Millennium International Management LP,False,0.61,2026-12-01,https://www.quivad.com/action/acerinox-s-a
 es,"Aena, S.M.E., S.A.",ES0105046017,"BlackRock Advisors, LLC",False,0.5,2026-11-12,https://www.quivad.com/action/aena-s-m-e-s-a
-es,"Amper, S.A.",ES0109260291,"Arrowstreet Capital, Limited Partnership",False,0.59,2026-11-10,https://www.quivad.com/action/amper-s-a
 es,"Atresmedia Corporacion de Medios de Comunicacion, S.A.",ES0109427734,"Connor, Clark & Lunn Investment Management Ltd.",False,0.5,2026-09-24,https://www.quivad.com/action/atresmedia-corporacion-de-medios-de-comunicacion-s-a
 es,"Bankinter, S.A.",ES0113679I37,"Wellington Managment Company, LLP",False,0.5,2026-12-01,https://www.quivad.com/action/bankinter-s-a
 es,"Cellnex Telecom, S.A.",ES0105066007,"D. E. Shaw & Co., L.P.",False,0.89,2026-12-02,https://www.quivad.com/action/cellnex-telecom-s-a
@@ -1059,22 +1057,21 @@ es,"Colonial SFL, Socimi, S.A.",ES0139140174,"Davidson Kempner European Partners
 es,"Edreams Odigeo, S.A.",LU1048328220,Citadel Advisors LLC,False,1.38,2026-12-01,https://www.quivad.com/action/edreams-odigeo-s-a
 es,"Edreams Odigeo, S.A.",LU1048328220,Capital Fund Management SA,False,0.89,2026-10-30,https://www.quivad.com/action/edreams-odigeo-s-a
 es,"Edreams Odigeo, S.A.",LU1048328220,ActusRayPartners Limited,False,0.8,2026-11-06,https://www.quivad.com/action/edreams-odigeo-s-a
-es,"Edreams Odigeo, S.A.",LU1048328220,Tages Capital LLP,False,0.66,2026-12-02,https://www.quivad.com/action/edreams-odigeo-s-a
+es,"Edreams Odigeo, S.A.",LU1048328220,Tages Capital LLP,False,0.71,2026-12-03,https://www.quivad.com/action/edreams-odigeo-s-a
 es,"Edreams Odigeo, S.A.",LU1048328220,"D. E. Shaw & Co., L.P.",False,0.5,2026-12-01,https://www.quivad.com/action/edreams-odigeo-s-a
+es,"Enagas, S.A.",ES0130960018,Millennium International Management LP,False,1.0,2026-12-03,https://www.quivad.com/action/enagas-s-a
 es,"Enagas, S.A.",ES0130960018,Point 72 Europe (London) LLP,False,0.99,2026-12-02,https://www.quivad.com/action/enagas-s-a
-es,"Enagas, S.A.",ES0130960018,Millennium International Management LP,False,0.92,2026-11-30,https://www.quivad.com/action/enagas-s-a
 es,"Enagas, S.A.",ES0130960018,"Wellington Managment Company, LLP",False,0.62,2026-10-01,https://www.quivad.com/action/enagas-s-a
-es,"Enagas, S.A.",ES0130960018,"ExodusPoint Capital Management, LP",False,0.59,2026-11-25,https://www.quivad.com/action/enagas-s-a
-es,"Enagas, S.A.",ES0130960018,"WorldQuant, LLC",False,0.59,2026-11-18,https://www.quivad.com/action/enagas-s-a
+es,"Enagas, S.A.",ES0130960018,"ExodusPoint Capital Management, LP",False,0.61,2026-12-03,https://www.quivad.com/action/enagas-s-a
 es,"Ence Energia y Celulosa, S.A.",ES0130625512,JPMorgan Asset Management (UK) Limited,False,0.79,2026-08-11,https://www.quivad.com/action/ence-energia-y-celulosa-s-a
 es,"Global Dominion Access, S.A.",ES0105130001,Capital Fund Management SA,False,0.59,2026-11-26,https://www.quivad.com/action/global-dominion-access-s-a
 es,"Grenergy Renovables, S.A.",ES0105079000,JPMorgan Asset Management (UK) Limited,False,1.78,2026-12-02,https://www.quivad.com/action/grenergy-renovables-s-a
 es,"Grenergy Renovables, S.A.",ES0105079000,"AQR Capital Management, LLC",False,0.5,2026-12-01,https://www.quivad.com/action/grenergy-renovables-s-a
-es,"Grifols, S.A.",ES0171996087,Kintbury Capital LLP,False,1.78,2026-10-29,https://www.quivad.com/action/grifols-s-a
+es,"Grifols, S.A.",ES0171996087,Kintbury Capital LLP,False,1.86,2026-12-03,https://www.quivad.com/action/grifols-s-a
 es,HBX Group International PLC,GB00BNXJB679,"Arrowstreet Capital, Limited Partnership",False,1.0,2026-11-02,https://www.quivad.com/action/hbx-group-international-plc
 es,"Indra Sistemas, S.A.",ES0118594417,"AQR Capital Management, LLC",False,0.88,2026-12-02,https://www.quivad.com/action/indra-sistemas-s-a
 es,"Laboratorios Farmaceuticos Rovi, S.A.",ES0157261019,JPMorgan Asset Management (UK) Limited,False,1.51,2026-07-24,https://www.quivad.com/action/laboratorios-farmaceuticos-rovi-s-a
-es,"Merlin Properties, Socimi, S.A.",ES0105025003,"BlackRock Financial Management, Inc.",False,0.8,2026-11-30,https://www.quivad.com/action/merlin-properties-socimi-s-a
+es,"Merlin Properties, Socimi, S.A.",ES0105025003,"BlackRock Financial Management, Inc.",False,0.92,2026-12-03,https://www.quivad.com/action/merlin-properties-socimi-s-a
 es,"Merlin Properties, Socimi, S.A.",ES0105025003,"BlackRock Advisors, LLC",False,0.7,2026-12-01,https://www.quivad.com/action/merlin-properties-socimi-s-a
 es,"Merlin Properties, Socimi, S.A.",ES0105025003,SFM UK Management LLP,False,0.57,2026-11-20,https://www.quivad.com/action/merlin-properties-socimi-s-a
 es,"Merlin Properties, Socimi, S.A.",ES0105025003,"BlackRock Institutional Trust Company, National Association",False,0.51,2026-12-02,https://www.quivad.com/action/merlin-properties-socimi-s-a
@@ -1824,8 +1821,8 @@ nl,AMG Critical Materials N.V.,NL0000888691,Systematica Investments Limited,Fals
 nl,AMG Critical Materials N.V.,NL0000888691,Acadian Asset Management LLC.,False,0.5,2026-11-30,https://www.quivad.com/action/amg-critical-materials-n-v
 nl,Akzo Nobel N.V.,NL0013267909,Davidson Kempner Capital Management LP,False,2.41,2026-10-09,https://www.quivad.com/action/akzo-nobel-n-v
 nl,Akzo Nobel N.V.,NL0013267909,"BlackRock Advisors, LLC",False,1.54,2026-11-05,https://www.quivad.com/action/akzo-nobel-n-v
-nl,Akzo Nobel N.V.,NL0013267909,Millennium International Management LP,False,1.49,2026-11-30,https://www.quivad.com/action/akzo-nobel-n-v
 nl,Akzo Nobel N.V.,NL0013267909,"O'Connor Alternative Investments, LLC",False,1.4,2026-11-13,https://www.quivad.com/action/akzo-nobel-n-v
+nl,Akzo Nobel N.V.,NL0013267909,Millennium International Management LP,False,1.36,2026-12-03,https://www.quivad.com/action/akzo-nobel-n-v
 nl,Akzo Nobel N.V.,NL0013267909,"Bridgewater Associates, LP",False,1.33,2026-11-04,https://www.quivad.com/action/akzo-nobel-n-v
 nl,Akzo Nobel N.V.,NL0013267909,Millennium Capital Partners LLP,False,1.3,2026-10-28,https://www.quivad.com/action/akzo-nobel-n-v
 nl,Akzo Nobel N.V.,NL0013267909,LMR Partners LLP,False,1.08,2026-10-27,https://www.quivad.com/action/akzo-nobel-n-v
@@ -1833,11 +1830,10 @@ nl,Akzo Nobel N.V.,NL0013267909,Qube Research & Technologies Ltd.,False,0.91,202
 nl,Akzo Nobel N.V.,NL0013267909,Capital Fund Management S.A.,False,0.7,2026-10-26,https://www.quivad.com/action/akzo-nobel-n-v
 nl,Akzo Nobel N.V.,NL0013267909,Pentwater Capital Management LP,False,0.51,2026-08-28,https://www.quivad.com/action/akzo-nobel-n-v
 nl,Akzo Nobel N.V.,NL0013267909,"D. E. Shaw & Co., L.P.",False,0.5,2026-12-02,https://www.quivad.com/action/akzo-nobel-n-v
-nl,Alfen N.V.,NL0012817175,"WorldQuant, LLC",False,1.24,2026-12-01,https://www.quivad.com/action/alfen-n-v
+nl,Alfen N.V.,NL0012817175,"WorldQuant, LLC",False,1.33,2026-12-03,https://www.quivad.com/action/alfen-n-v
 nl,Alfen N.V.,NL0012817175,Citadel Advisors LLC,False,0.8,2026-12-02,https://www.quivad.com/action/alfen-n-v
 nl,Alfen N.V.,NL0012817175,Jane Street Group LLC,False,0.61,2026-11-27,https://www.quivad.com/action/alfen-n-v
 nl,Alfen N.V.,NL0012817175,"Two Sigma Investments, LP",False,0.59,2026-12-02,https://www.quivad.com/action/alfen-n-v
-nl,Alfen N.V.,NL0012817175,Citadel Securities (Europe) Limited,False,0.58,2026-11-30,https://www.quivad.com/action/alfen-n-v
 nl,Arcadis N.V.,NL0006237562,"AQR Capital Management, LLC",False,0.5,2026-11-25,https://www.quivad.com/action/arcadis-n-v
 nl,Arcadis N.V.,NL0006237562,Capital Fund Management S.A.,False,0.5,2026-07-23,https://www.quivad.com/action/arcadis-n-v
 nl,Basic-Fit N.V.,NL0011872650,Sculptor Capital Management Europe Limited,False,0.82,2026-10-13,https://www.quivad.com/action/basic-fit-n-v
@@ -1863,7 +1859,7 @@ nl,NSI N.V.,NL0012365084,Numeric Investors LLC,False,0.74,2026-12-02,https://www
 nl,NSI N.V.,NL0012365084,Actus Ray Partners Limited,False,0.64,2026-11-25,https://www.quivad.com/action/nsi-n-v
 nl,Pharming Group N.V.,NL0010391025,Citadel Advisors LLC,False,1.02,2026-12-01,https://www.quivad.com/action/pharming-group-n-v
 nl,Pharming Group N.V.,NL0010391025,Capstone Volatility Master (Cayman) Limited,False,0.84,2026-11-11,https://www.quivad.com/action/pharming-group-n-v
-nl,Pharming Group N.V.,NL0010391025,"Two Sigma Investments, LP",False,0.65,2026-12-01,https://www.quivad.com/action/pharming-group-n-v
+nl,Pharming Group N.V.,NL0010391025,"Two Sigma Investments, LP",False,0.59,2026-12-03,https://www.quivad.com/action/pharming-group-n-v
 nl,Pharming Group N.V.,NL0010391025,Whitebox Advisors LLC,False,0.58,2026-06-03,https://www.quivad.com/action/pharming-group-n-v
 nl,PostNL N.V.,NL0009739416,Actus Ray Partners Limited,False,0.92,2026-12-01,https://www.quivad.com/action/postnl-n-v
 nl,PostNL N.V.,NL0009739416,Goldman Sachs Asset Management International,False,0.81,2026-09-02,https://www.quivad.com/action/postnl-n-v
@@ -1884,13 +1880,12 @@ nl,Sligro Food Group N.V.,NL0000817179,JPMorgan Asset Management (UK) Ltd.,False
 nl,Sligro Food Group N.V.,NL0000817179,Citadel Advisors LLC,False,0.79,2026-11-26,https://www.quivad.com/action/sligro-food-group-n-v
 nl,TKH Group N.V.,NL0000852523,Capital Fund Management S.A.,False,0.78,2026-10-14,https://www.quivad.com/action/tkh-group-n-v
 nl,The Magnum Ice Cream Company N.V.,NL0015002MS2,Capital Fund Management S.A.,False,0.58,2026-08-27,https://www.quivad.com/action/the-magnum-ice-cream-company-n-v
-nl,Theon International Plc,CY0200751713,"Two Sigma Investments, LP",False,0.61,2026-11-20,https://www.quivad.com/action/theon-international-plc
+nl,Theon International Plc,CY0200751713,"Two Sigma Investments, LP",False,0.71,2026-12-03,https://www.quivad.com/action/theon-international-plc
 nl,Theon International Plc,CY0200751713,"PDT Partners, LLC",False,0.5,2026-10-22,https://www.quivad.com/action/theon-international-plc
 nl,Theon International Plc,CY0200751713,Squarepoint Ops LLC,False,0.5,2026-11-03,https://www.quivad.com/action/theon-international-plc
 nl,TomTom N.V.,NL0013332471,JPMorgan Asset Management (UK) Ltd.,False,0.87,2026-11-04,https://www.quivad.com/action/tomtom-n-v
 nl,TomTom N.V.,NL0013332471,Citadel Advisors LLC,False,0.58,2026-11-19,https://www.quivad.com/action/tomtom-n-v
 nl,TomTom N.V.,NL0013332471,Numeric Investors LLC,False,0.56,2026-12-01,https://www.quivad.com/action/tomtom-n-v
-nl,Universal Music Group N.V.,NL0015000IY2,Capital Fund Management S.A.,False,0.59,2026-11-19,https://www.quivad.com/action/universal-music-group-n-v
 no,3030 DVD AS,NO0010955917,Citadel Securities (Europe) Limited,False,0.66,2026-12-03,https://www.quivad.com/action/3030-dvd-as
 no,Aker BP,NO0010345853,KGH LTD.,False,1.01,2026-11-20,https://www.quivad.com/action/aker-bp
 no,Aker Solutions,NO0010716582,Oceanic Investment Management Limited,False,0.61,2026-09-04,https://www.quivad.com/action/aker-solutions
@@ -2088,7 +2083,7 @@ se,Invisio AB,SE0001200015,Woodline Partners LP,False,0.57,2026-11-26,https://ww
 se,Inwido AB (publ),SE0006220018,PDT Partners LLC,False,0.59,2026-10-27,https://www.quivad.com/action/inwido-ab-publ
 se,Inwido AB (publ),SE0006220018,Citadel Advisors LLC,False,0.58,2026-11-11,https://www.quivad.com/action/inwido-ab-publ
 se,JM AB,SE0000806994,JPMorgan Asset Management (UK) Ltd,False,2.12,2026-11-24,https://www.quivad.com/action/jm-ab
-se,JM AB,SE0000806994,PDT Partners LLC,False,1.5,2026-10-22,https://www.quivad.com/action/jm-ab
+se,JM AB,SE0000806994,PDT Partners LLC,False,1.49,2026-12-04,https://www.quivad.com/action/jm-ab
 se,JM AB,SE0000806994,Acadian Asset Management LLC,False,1.12,2026-07-21,https://www.quivad.com/action/jm-ab
 se,JM AB,SE0000806994,ActusRayPartners Limited,False,0.87,2026-11-26,https://www.quivad.com/action/jm-ab
 se,JM AB,SE0000806994,Connor Clark & Lunn Investment Management Ltd.,False,0.7,2026-07-16,https://www.quivad.com/action/jm-ab
