@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+TIN INN Holding AG,40036367,DE000A40ZTT8,BM Grundbesitz GmbH & Co. KG,in enger Beziehung,Aktie,Kauf,"8,05 EUR","11.672,50 EUR",2026-12-07,2026-12-07,Xetra,2026-12-07 14:03:57,8.05,EUR,11672.5,2026-12-07 14:13:39
 Zalando SE,40022503,DE000ZAL1111,Aktieselskabet af 1.2.2017,in enger Beziehung,Aktie,Kauf,"29,39 EUR","14.254,15 EUR",2026-12-07,2026-12-02,BLOCKMATCH EUROPE SELECT,2026-12-07 12:11:00,29.39,EUR,14254.15,2026-12-07 12:43:42
 Zalando SE,40022503,DE000ZAL1111,Aktieselskabet af 1.2.2017,in enger Beziehung,Aktie,Kauf,"29,43 EUR","4.292.865,81 EUR",2026-12-07,2026-12-02,BLOCKMATCH EUROPE NT,2026-12-07 12:11:00,29.43,EUR,4292865.81,2026-12-07 12:43:42
 Zalando SE,40022503,DE000ZAL1111,Aktieselskabet af 1.2.2017,in enger Beziehung,Aktie,Kauf,"29,32 EUR","73.076,74 EUR",2026-12-07,2026-12-02,TURQUOISE EUROPE – LIT ORDER BOOK,2026-12-07 12:11:00,29.32,EUR,73076.74,2026-12-07 12:43:42
