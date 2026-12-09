@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Smartbroker Holding AG,50053124,DE000A2GS609,"Kolbinger, André",Vorstand,Aktie,Kauf,"6,57 EUR","26.280,00 EUR",2026-12-09,2026-12-07,Tradegate Exchange,2026-12-09 11:01:12,6.57,EUR,26280.0,2026-12-09 11:13:41
 EnviTec Biogas AG,40006808,DE000A0MVLS8,2. vLB GmbH & Co. KG,in enger Beziehung,Aktie,Kauf,"17,11 EUR","716.809,04 EUR",2026-11-27,2026-11-18,Tradegate,2026-12-09 09:39:06,17.11,EUR,716809.04,2026-12-09 10:13:36
 Zalando SE,40022503,DE000ZAL1111,Aktieselskabet af 1.2.2017,in enger Beziehung,Aktie,Kauf,"29,45 EUR","332.317,27 EUR",2026-12-08,2026-12-03,CBOE EUROPE – DXE ORDER BOOKS (NL),2026-12-09 08:18:09,29.45,EUR,332317.27,2026-12-09 08:43:40
 Zalando SE,40022503,DE000ZAL1111,Aktieselskabet af 1.2.2017,in enger Beziehung,Aktie,Kauf,"29,49 EUR","404.757,47 EUR",2026-12-08,2026-12-03,TURQUOISE EUROPE - DARK,2026-12-09 08:16:05,29.49,EUR,404757.47,2026-12-09 08:43:40
