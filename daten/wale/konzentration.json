@@ -1,12 +1,12 @@
 {
- "geladen": "2026-12-11T07:50+00:00",
+ "geladen": "2026-12-11T20:18+00:00",
  "quelle": "FraudCoins.com (2026). On-chain holder-concentration dataset. https://fraudcoins.com/data/ (CC BY 4.0)",
  "coins": {
   "AAVE": {
    "top10_pct": 21.6,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "AMP": {
    "top10_pct": 44.4,
@@ -18,7 +18,7 @@
    "top10_pct": 16.2,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "CYBER": {
    "top10_pct": 64.4,
@@ -30,25 +30,25 @@
    "top10_pct": 23.5,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "FET": {
-   "top10_pct": 42.3,
+   "top10_pct": 42.4,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "FLOKI": {
    "top10_pct": 10.3,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "GRT": {
    "top10_pct": 27.8,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "MAGIC": {
    "top10_pct": 7.3,
@@ -60,19 +60,19 @@
    "top10_pct": 20.2,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "POL": {
-   "top10_pct": 12.6,
+   "top10_pct": 12.5,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "SHIB": {
    "top10_pct": 12.1,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "TURBO": {
    "top10_pct": 18.1,
@@ -84,13 +84,13 @@
    "top10_pct": 22.1,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   },
   "WLFI": {
-   "top10_pct": 84.8,
+   "top10_pct": 84.9,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-10"
+   "gemessen": "2026-12-11"
   }
  }
 }
