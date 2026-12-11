@@ -1,4 +1,9 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+ProCredit Holding AG,10120321,DE0006223407,"Chatzis, Georgios",Vorstand,Aktie,Kauf,"10,66 EUR","3.241,96 EUR",2026-12-11,2026-12-09,,2026-12-11 17:44:49,10.66,EUR,3241.96,2026-12-11 18:13:42
+ProCredit Holding AG,10120321,DE0006223407,"Bibolli, Eriola",Vorstand,Aktie,Kauf,"10,66 EUR","5.748,08 EUR",2026-12-11,2026-12-09,,2026-12-11 17:44:49,10.66,EUR,5748.08,2026-12-11 18:13:42
+ProCredit Holding AG,10120321,DE0006223407,"Joleska Popovska, Jovanka",Aufsichtsrat,Aktie,Kauf,"10,66 EUR","1.493,01 EUR",2026-12-11,2026-12-09,,2026-12-11 17:44:49,10.66,EUR,1493.01,2026-12-11 18:13:42
+ProCredit Holding AG,10120321,DE0006223407,"Dagrosa, Christian",Vorstand,Aktie,Kauf,"10,66 EUR","3.540,56 EUR",2026-12-11,2026-12-09,,2026-12-11 17:44:49,10.66,EUR,3540.56,2026-12-11 18:13:42
+ProCredit Holding AG,10120321,DE0006223407,"Beeck, Christoph",Vorstand,Aktie,Kauf,"10,66 EUR","3.583,22 EUR",2026-12-11,2026-12-09,,2026-12-11 17:44:49,10.66,EUR,3583.22,2026-12-11 18:13:42
 SAP SE,40001244,DE0007164600,"Alam, Muhammad",Vorstand,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 17:29:26,0.0,EUR,0.0,2026-12-11 17:43:35
 SAP SE,40001244,DE0007164600,"Klein, Eva",in enger Beziehung,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 17:29:26,0.0,EUR,0.0,2026-12-11 17:43:35
 SAP SE,40001244,DE0007164600,"Lamade, Lars",Aufsichtsrat,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 17:03:44,0.0,EUR,0.0,2026-12-11 17:13:39
