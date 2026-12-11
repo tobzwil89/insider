@@ -1,4 +1,6 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+SAP SE,40001244,DE0007164600,"Alam, Muhammad",Vorstand,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 17:29:26,0.0,EUR,0.0,2026-12-11 17:43:35
+SAP SE,40001244,DE0007164600,"Klein, Eva",in enger Beziehung,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 17:29:26,0.0,EUR,0.0,2026-12-11 17:43:35
 SAP SE,40001244,DE0007164600,"Lamade, Lars",Aufsichtsrat,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 17:03:44,0.0,EUR,0.0,2026-12-11 17:13:39
 SAP SE,40001244,DE0007164600,"Steinhäuser, Sebastian",Vorstand,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 17:03:44,0.0,EUR,0.0,2026-12-11 17:13:39
 Siemens Aktiengesellschaft,40001273,DE0007236101,"Hartmann, Oliver",Aufsichtsrat,Aktie,Sonstiges,,,2026-12-11,2026-12-10,,2026-12-11 16:58:52,,,,2026-12-11 17:13:39
