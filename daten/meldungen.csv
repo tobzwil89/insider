@@ -1,4 +1,10 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+SAP SE,40001244,DE0007164600,"Lamade, Lars",Aufsichtsrat,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 17:03:44,0.0,EUR,0.0,2026-12-11 17:13:39
+SAP SE,40001244,DE0007164600,"Steinhäuser, Sebastian",Vorstand,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 17:03:44,0.0,EUR,0.0,2026-12-11 17:13:39
+Siemens Aktiengesellschaft,40001273,DE0007236101,"Hartmann, Oliver",Aufsichtsrat,Aktie,Sonstiges,,,2026-12-11,2026-12-10,,2026-12-11 16:58:52,,,,2026-12-11 17:13:39
+SAP SE,40001244,DE0007164600,"Ehrmann, Marielle",Aufsichtsrat,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-11,2026-12-10,,2026-12-11 16:58:52,0.0,EUR,0.0,2026-12-11 17:13:39
+NORMA Group SE,40014127,DE000A1H8BV3,"Seeger, Birgit",Vorstand,Aktie,Kauf,"11,70 EUR","9.991,80 EUR",2026-12-11,2026-12-10,Tradegate Exchange,2026-12-11 16:58:52,11.7,EUR,9991.8,2026-12-11 17:13:39
+7C Solarparken AG,40000662,DE000A11QW68,Wattmann GmbH,in enger Beziehung,Aktie,Verkauf,"1,85 EUR","191.426,90 EUR",2026-12-11,2026-12-08,,2026-12-11 16:53:37,1.85,EUR,191426.9,2026-12-11 17:13:39
 Nexum Group AG,40027033,DE000A41YGA6,Lise Investment GmbH,in enger Beziehung,Aktie,Kauf,"0,78 EUR","390,00 EUR",2026-12-11,2026-12-10,XETRA,2026-12-11 12:01:55,0.78,EUR,390.0,2026-12-11 12:13:39
 Nexum Group AG,40027033,DE000A41YGA6,"von Bismarck, Johannes",Aufsichtsrat,Aktie,Kauf,"0,80 EUR","4.000,00 EUR",2026-12-11,2026-12-09,XETRA,2026-12-11 11:56:47,0.8,EUR,4000.0,2026-12-11 12:13:39
 Nexum Group AG,40027033,DE000A41YGA6,Lise Investment GmbH,in enger Beziehung,Aktie,Kauf,"0,79 EUR","2.770,00 EUR",2026-12-11,2026-12-09,XETRA,2026-12-11 11:56:47,0.79,EUR,2770.0,2026-12-11 12:13:39
