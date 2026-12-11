@@ -1,4 +1,7 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Nexum Group AG,40027033,DE000A41YGA6,Lise Investment GmbH,in enger Beziehung,Aktie,Kauf,"0,78 EUR","390,00 EUR",2026-12-11,2026-12-10,XETRA,2026-12-11 12:01:55,0.78,EUR,390.0,2026-12-11 12:13:39
+Nexum Group AG,40027033,DE000A41YGA6,"von Bismarck, Johannes",Aufsichtsrat,Aktie,Kauf,"0,80 EUR","4.000,00 EUR",2026-12-11,2026-12-09,XETRA,2026-12-11 11:56:47,0.8,EUR,4000.0,2026-12-11 12:13:39
+Nexum Group AG,40027033,DE000A41YGA6,Lise Investment GmbH,in enger Beziehung,Aktie,Kauf,"0,79 EUR","2.770,00 EUR",2026-12-11,2026-12-09,XETRA,2026-12-11 11:56:47,0.79,EUR,2770.0,2026-12-11 12:13:39
 Mutares SE & Co. KGaA,40008767,NO0012530965,"Friedrich, Mark",Vorstand,Schuldtitel,Sonstiges,,,2026-12-10,2026-12-09,,2026-12-11 08:49:42,,,,2026-12-11 09:13:40
 Viromed Medical AG,40034243,DE000A40ZVN7,"Perbandt, Heike",in enger Beziehung,Aktie,Verkauf,"3,19 EUR","81.230,00 EUR",2026-12-10,2026-12-03,XETRA,2026-12-11 08:24:01,3.19,EUR,81230.0,2026-12-11 08:43:42
 tk accelis Group AG & Co. KGaA,40036903,DE000TKCC1S8,"Wodera, Daniel",Vorstand,Aktie,Kauf,"23,46 EUR","70.380,00 EUR",2026-12-09,2026-12-09,XETRA,2026-12-10 08:36:45,23.46,EUR,70380.0,2026-12-10 11:13:38
