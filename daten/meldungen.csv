@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Viromed Medical AG,40034243,DE000A40ZVN7,"Perbandt, Heike",in enger Beziehung,Aktie,Verkauf,"3,19 EUR","81.230,00 EUR",2026-12-10,2026-12-03,XETRA,2026-12-11 08:24:01,3.19,EUR,81230.0,2026-12-11 08:43:42
 tk accelis Group AG & Co. KGaA,40036903,DE000TKCC1S8,"Wodera, Daniel",Vorstand,Aktie,Kauf,"23,46 EUR","70.380,00 EUR",2026-12-09,2026-12-09,XETRA,2026-12-10 08:36:45,23.46,EUR,70380.0,2026-12-10 11:13:38
 Nexum Group AG,40027033,DE000A41YGA6,"von Bismarck, Johannes",Aufsichtsrat,Aktie,Kauf,"0,89 EUR","21.450,00 EUR",2026-12-09,2026-12-08,Börse Frankfurt,2026-12-09 13:08:36,0.89,EUR,21450.0,2026-12-09 13:43:35
 Nexum Group AG,40027033,DE000A41YGA6,Lise Investment GmbH,in enger Beziehung,Aktie,Kauf,"0,85 EUR","3.400,00 EUR",2026-12-09,2026-12-08,XETRA,2026-12-09 13:08:36,0.85,EUR,3400.0,2026-12-09 13:43:35
