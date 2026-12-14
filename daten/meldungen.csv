@@ -1,4 +1,6 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Deutsche Telekom AG,40000239,DE0005557508,"Hofmeyr, Jan",Vorstand,Aktie,Sonstiges,"26,90 EUR","1.990.062,00 EUR",2026-12-11,2026-12-10,Xetra,2026-12-14 10:56:25,26.9,EUR,1990062.0,2026-12-14 11:13:29
+K+S Aktiengesellschaft,40001292,DE000KSAG888,"Bartmer, Carl-Albrecht",Aufsichtsrat,Aktie,Verkauf,"12,04 EUR","120.400,00 EUR",2026-12-11,2026-12-11,Tradegate,2026-12-14 10:52:13,12.04,EUR,120400.0,2026-12-14 11:13:29
 ProCredit Holding AG,10120321,DE0006223407,"Chatzis, Georgios",Vorstand,Aktie,Kauf,"10,66 EUR","3.241,96 EUR",2026-12-11,2026-12-09,,2026-12-11 17:44:49,10.66,EUR,3241.96,2026-12-11 18:13:42
 ProCredit Holding AG,10120321,DE0006223407,"Bibolli, Eriola",Vorstand,Aktie,Kauf,"10,66 EUR","5.748,08 EUR",2026-12-11,2026-12-09,,2026-12-11 17:44:49,10.66,EUR,5748.08,2026-12-11 18:13:42
 ProCredit Holding AG,10120321,DE0006223407,"Joleska Popovska, Jovanka",Aufsichtsrat,Aktie,Kauf,"10,66 EUR","1.493,01 EUR",2026-12-11,2026-12-09,,2026-12-11 17:44:49,10.66,EUR,1493.01,2026-12-11 18:13:42
