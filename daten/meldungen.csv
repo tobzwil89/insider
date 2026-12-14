@@ -1,4 +1,12 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Zalando SE,40022503,DE000ZAL1111,"Arndt, Dr. Astrid",Vorstand,Aktie,Sonstiges,"28,19 EUR","59.432,25 EUR",2026-12-14,2026-12-11,XETRA - REGULIERTER MARKT,2026-12-14 15:19:57,28.19,EUR,59432.25,2026-12-14 15:43:38
+Zalando SE,40022503,DE000ZAL1111,"Arndt, Dr. Astrid",Vorstand,Aktie,Sonstiges,"28,22 EUR","108.844,54 EUR",2026-12-14,2026-12-11,,2026-12-14 15:19:57,28.22,EUR,108844.54,2026-12-14 15:43:38
+RWE Aktiengesellschaft,40001211,DE0007037129,"Gerbaulet, Ute",Aufsichtsrat,Aktie,Kauf,"58,73 EUR","4.992,05 EUR",2026-12-14,2026-12-10,XETRA,2026-12-14 15:14:31,58.73,EUR,4992.05,2026-12-14 15:43:38
+RWE Aktiengesellschaft,40001211,DE0007037129,"Gerbaulet, Ute",Aufsichtsrat,Aktie,Kauf,"59,63 EUR","5.008,92 EUR",2026-12-14,2026-12-09,XETRA,2026-12-14 15:14:31,59.63,EUR,5008.92,2026-12-14 15:43:38
+Dürr Aktiengesellschaft,40000990,DE0005565204,"Friedrich, Dr. Lars",Vorstand,Aktie,Kauf,"14,02 EUR","64.492,00 EUR",2026-12-14,2026-12-11,XETRA,2026-12-14 15:14:31,14.02,EUR,64492.0,2026-12-14 15:43:38
+Dürr Aktiengesellschaft,40000990,DE0005565204,"Schmitt, Dr. Daniel",Vorstand,Aktie,Kauf,"14,36 EUR","14.360,00 EUR",2026-12-14,2026-12-08,Tradegate,2026-12-14 15:14:31,14.36,EUR,14360.0,2026-12-14 15:43:38
+DEUTZ Aktiengesellschaft,40001150,DE0006305006,"Voggenreiter, Dr. Dietmar",Aufsichtsrat,Aktie,Kauf,"8,38 EUR","41.900,00 EUR",2026-12-14,2026-12-11,Xetra,2026-12-14 15:14:31,8.38,EUR,41900.0,2026-12-14 15:43:38
+DEUTZ Aktiengesellschaft,40001150,DE0006305006,"Schulte, Dr. Sebastian C.",Vorstand,Aktie,Kauf,"8,46 EUR","49.943,50 EUR",2026-12-14,2026-12-11,Tradegate Exchange,2026-12-14 15:14:31,8.46,EUR,49943.5,2026-12-14 15:43:38
 bet-at-home.com AG,40005712,DE000A0DNAY5,Sulzbacher Unternehmensberatungs GmbH,in enger Beziehung,Aktie,Sonstiges,,,2026-12-14,2026-11-30,,2026-12-14 14:58:44,,,,2026-12-14 15:13:39
 RENK Group AG,50085580,DE000RENK730,"Sagel, Dr. Alexander",Vorstand,Aktie,Kauf,"37,64 EUR","50.854,21 EUR",2026-12-14,2026-12-11,Xetra,2026-12-14 14:53:06,37.64,EUR,50854.21,2026-12-14 15:13:39
 Douglas AG,40035581,DE000BEAU1Y4,"Bellaiche, Jean-Marc",Vorstand,Aktie,Kauf,"6,40 EUR","121.224,50 EUR",2026-12-14,2026-12-11,XETRA,2026-12-14 14:53:06,6.4,EUR,121224.5,2026-12-14 15:13:39
