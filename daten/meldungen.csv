@@ -1,4 +1,7 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+bet-at-home.com AG,40005712,DE000A0DNAY5,Sulzbacher Unternehmensberatungs GmbH,in enger Beziehung,Aktie,Sonstiges,,,2026-12-14,2026-11-30,,2026-12-14 14:58:44,,,,2026-12-14 15:13:39
+RENK Group AG,50085580,DE000RENK730,"Sagel, Dr. Alexander",Vorstand,Aktie,Kauf,"37,64 EUR","50.854,21 EUR",2026-12-14,2026-12-11,Xetra,2026-12-14 14:53:06,37.64,EUR,50854.21,2026-12-14 15:13:39
+Douglas AG,40035581,DE000BEAU1Y4,"Bellaiche, Jean-Marc",Vorstand,Aktie,Kauf,"6,40 EUR","121.224,50 EUR",2026-12-14,2026-12-11,XETRA,2026-12-14 14:53:06,6.4,EUR,121224.5,2026-12-14 15:13:39
 Deutsche Telekom AG,40000239,DE0005557508,"Hofmeyr, Jan",Vorstand,Aktie,Sonstiges,"26,90 EUR","1.990.062,00 EUR",2026-12-11,2026-12-10,Xetra,2026-12-14 10:56:25,26.9,EUR,1990062.0,2026-12-14 11:13:29
 K+S Aktiengesellschaft,40001292,DE000KSAG888,"Bartmer, Carl-Albrecht",Aufsichtsrat,Aktie,Verkauf,"12,04 EUR","120.400,00 EUR",2026-12-11,2026-12-11,Tradegate,2026-12-14 10:52:13,12.04,EUR,120400.0,2026-12-14 11:13:29
 ProCredit Holding AG,10120321,DE0006223407,"Chatzis, Georgios",Vorstand,Aktie,Kauf,"10,66 EUR","3.241,96 EUR",2026-12-11,2026-12-09,,2026-12-11 17:44:49,10.66,EUR,3241.96,2026-12-11 18:13:42
