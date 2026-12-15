@@ -1,4 +1,7 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Pentixapharm Holding AG,50090404,DE000A40AEG0,"Merten, Dr. Erik",Vorstand,Aktie,Kauf,"1,90 EUR","55.966,95 EUR",2026-12-15,2026-12-11,Tradegate,2026-12-15 13:13:18,1.9,EUR,55966.95,2026-12-15 13:43:39
+Nexum Group AG,40027033,DE000A41YGA6,"von Bismarck, Johannes",Aufsichtsrat,Aktie,Kauf,"0,78 EUR","7.750,00 EUR",2026-12-15,2026-12-14,XETRA,2026-12-15 13:13:18,0.78,EUR,7750.0,2026-12-15 13:43:39
+Douglas AG,40035581,DE000BEAU1Y4,"Bellaiche, Jean-Marc",Vorstand,Aktie,Kauf,"6,38 EUR","6.380,00 EUR",2026-12-15,2026-12-14,XETRA,2026-12-15 13:13:18,6.38,EUR,6380.0,2026-12-15 13:43:39
 PWO AG,40001220,DE0006968001,Consult Invest Beteiligungsberatungs-GmbH,in enger Beziehung,Aktie,Kauf,"18,40 EUR","4.600,00 EUR",2026-12-15,2026-12-10,Xetra,2026-12-15 12:12:36,18.4,EUR,4600.0,2026-12-15 12:43:45
 SAP SE,40001244,DE0007164600,"Lamade, Lars",Aufsichtsrat,Aktie,Sonstiges,"184,81 EUR","9.292,58 EUR",2026-12-14,2026-12-11,AQUIS EXCHANGE EUROPE,2026-12-15 09:15:53,184.81,EUR,9292.58,2026-12-15 09:43:36
 SAP SE,40001244,DE0007164600,"Klein, Eva",in enger Beziehung,Aktie,Sonstiges,"184,81 EUR","645,59 EUR",2026-12-14,2026-12-11,AQUIS EXCHANGE EUROPE,2026-12-15 09:15:53,184.81,EUR,645.59,2026-12-15 09:43:36
