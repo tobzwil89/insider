@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+PWO AG,40001220,DE0006968001,Consult Invest Beteiligungsberatungs-GmbH,in enger Beziehung,Aktie,Kauf,"18,40 EUR","4.600,00 EUR",2026-12-15,2026-12-10,Xetra,2026-12-15 12:12:36,18.4,EUR,4600.0,2026-12-15 12:43:45
 SAP SE,40001244,DE0007164600,"Lamade, Lars",Aufsichtsrat,Aktie,Sonstiges,"184,81 EUR","9.292,58 EUR",2026-12-14,2026-12-11,AQUIS EXCHANGE EUROPE,2026-12-15 09:15:53,184.81,EUR,9292.58,2026-12-15 09:43:36
 SAP SE,40001244,DE0007164600,"Klein, Eva",in enger Beziehung,Aktie,Sonstiges,"184,81 EUR","645,59 EUR",2026-12-14,2026-12-11,AQUIS EXCHANGE EUROPE,2026-12-15 09:15:53,184.81,EUR,645.59,2026-12-15 09:43:36
 SAP SE,40001244,DE0007164600,"Ehrmann, Marielle",Aufsichtsrat,Aktie,Sonstiges,"184,81 EUR","25.318,38 EUR",2026-12-14,2026-12-11,AQUIS EXCHANGE EUROPE,2026-12-15 09:15:53,184.81,EUR,25318.38,2026-12-15 09:43:36
