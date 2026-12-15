@@ -1,12 +1,12 @@
 {
- "geladen": "2026-12-15T00:48+00:00",
+ "geladen": "2026-12-15T12:51+00:00",
  "quelle": "FraudCoins.com (2026). On-chain holder-concentration dataset. https://fraudcoins.com/data/ (CC BY 4.0)",
  "coins": {
   "AAVE": {
    "top10_pct": 21.5,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "AMP": {
    "top10_pct": 44.4,
@@ -15,10 +15,10 @@
    "gemessen": "2026-12-06"
   },
   "ARB": {
-   "top10_pct": 16.3,
+   "top10_pct": 16,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "CYBER": {
    "top10_pct": 64.4,
@@ -30,25 +30,25 @@
    "top10_pct": 23.5,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "FET": {
-   "top10_pct": 41,
+   "top10_pct": 41.1,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "FLOKI": {
    "top10_pct": 10.3,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "GRT": {
-   "top10_pct": 27.8,
+   "top10_pct": 28.1,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "MAGIC": {
    "top10_pct": 6.3,
@@ -60,19 +60,19 @@
    "top10_pct": 20.2,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "POL": {
    "top10_pct": 12.5,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "SHIB": {
    "top10_pct": 12.1,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "TURBO": {
    "top10_pct": 18.1,
@@ -84,13 +84,13 @@
    "top10_pct": 22.1,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   },
   "WLFI": {
    "top10_pct": 84.9,
    "auffaellig": false,
    "schwelle_pct": 50,
-   "gemessen": "2026-12-14"
+   "gemessen": "2026-12-15"
   }
  }
 }
