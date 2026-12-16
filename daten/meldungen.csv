@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+FamiCord AG,40006212,DE000A0BL849,"Baran, Jakub Julian",Vorstand,Aktie,Sonstiges,"2,25 EUR","236.441,25 EUR",2026-12-16,2026-12-15,,2026-12-16 16:37:27,2.25,EUR,236441.25,2026-12-16 16:43:36
 RWE Aktiengesellschaft,40001211,DE0007037129,"Kircher, Mag. Dr. h.c. Monika",Aufsichtsrat,Aktie,Kauf,"58,51 EUR","67.526,08 EUR",2026-12-16,2026-12-15,Xetra,2026-12-16 08:55:32,58.51,EUR,67526.08,2026-12-16 09:00:32
 TUI AG,40001186,DE000TUAG505,"Ciomperlik, Marco",Vorstand,Aktie,Kauf,"7,29 EUR","14.211,60 EUR",2026-12-15,2026-12-14,FWB,2026-12-16 08:49:42,7.29,EUR,14211.6,2026-12-16 09:00:32
 ElringKlinger AG,40001370,DE0007856023,"Zimmer, Ulrich",Vorstand,Aktie,Sonstiges,"5,60 EUR","84.000,00 EUR",2026-12-15,2026-12-11,Xetra,2026-12-15 17:15:40,5.6,EUR,84000.0,2026-12-15 17:43:39
