@@ -1,4 +1,6 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+RWE Aktiengesellschaft,40001211,DE0007037129,"Kircher, Mag. Dr. h.c. Monika",Aufsichtsrat,Aktie,Kauf,"58,51 EUR","67.526,08 EUR",2026-12-16,2026-12-15,Xetra,2026-12-16 08:55:32,58.51,EUR,67526.08,2026-12-16 09:00:32
+TUI AG,40001186,DE000TUAG505,"Ciomperlik, Marco",Vorstand,Aktie,Kauf,"7,29 EUR","14.211,60 EUR",2026-12-15,2026-12-14,FWB,2026-12-16 08:49:42,7.29,EUR,14211.6,2026-12-16 09:00:32
 ElringKlinger AG,40001370,DE0007856023,"Zimmer, Ulrich",Vorstand,Aktie,Sonstiges,"5,60 EUR","84.000,00 EUR",2026-12-15,2026-12-11,Xetra,2026-12-15 17:15:40,5.6,EUR,84000.0,2026-12-15 17:43:39
 Landesbank Baden-Württemberg,10100430,,"Ilg, Bernhard",Aufsichtsrat,Schuldtitel,Sonstiges,"100,00 EUR","100.000,00 EUR",2026-12-15,2026-12-09,,2026-12-15 15:44:47,100.0,EUR,100000.0,2026-12-15 16:13:48
 Landesbank Baden-Württemberg,10100430,,"Ilg, Bernhard",Aufsichtsrat,Schuldtitel,Sonstiges,"100,00 EUR","60.000,00 EUR",2026-12-15,2026-12-09,,2026-12-15 15:40:04,100.0,EUR,60000.0,2026-12-15 16:13:48
