@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+AMADEUS FIRE AG,40001855,DE0005093108,"Weixler, Otto Kajetan",Aufsichtsrat,Aktie,Kauf,"17,03 EUR","17.028,80 EUR",2026-12-17,2026-12-17,XETRA,2026-12-17 13:32:44,17.03,EUR,17028.8,2026-12-17 13:43:49
 Freund & Partner GmbH Steuerberatungsgesellschaft,40013725,DE000A5GS388,"Dieckow, StB Simone",in enger Beziehung,Schuldtitel,Kauf,"1.000,00 EUR","200.000,00 EUR",2026-12-16,2026-12-16,,2026-12-17 09:20:56,1000.0,EUR,200000.0,2026-12-17 09:43:44
 Fresenius Medical Care AG,40001001,DE0005785802,"Häring, Dr. Jörg",Vorstand,Aktie,Kauf,"37,90 EUR","201.097,40 EUR",2026-12-16,2026-12-15,Börse Stuttgart,2026-12-17 09:20:56,37.9,EUR,201097.4,2026-12-17 09:43:44
 Mutares SE & Co. KGaA,40008767,DE000A2NB650,"Friedrich, Mark",Vorstand,Aktie,Sonstiges,"17,20 EUR","1.241.974,89 EUR",2026-12-16,2026-12-10,,2026-12-17 09:17:48,17.2,EUR,1241974.89,2026-12-17 09:43:44
