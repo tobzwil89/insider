@@ -1,4 +1,11 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Freund & Partner GmbH Steuerberatungsgesellschaft,40013725,DE000A5GS388,"Dieckow, StB Simone",in enger Beziehung,Schuldtitel,Kauf,"1.000,00 EUR","200.000,00 EUR",2026-12-16,2026-12-16,,2026-12-17 09:20:56,1000.0,EUR,200000.0,2026-12-17 09:43:44
+Fresenius Medical Care AG,40001001,DE0005785802,"Häring, Dr. Jörg",Vorstand,Aktie,Kauf,"37,90 EUR","201.097,40 EUR",2026-12-16,2026-12-15,Börse Stuttgart,2026-12-17 09:20:56,37.9,EUR,201097.4,2026-12-17 09:43:44
+Mutares SE & Co. KGaA,40008767,DE000A2NB650,"Friedrich, Mark",Vorstand,Aktie,Sonstiges,"17,20 EUR","1.241.974,89 EUR",2026-12-16,2026-12-10,,2026-12-17 09:17:48,17.2,EUR,1241974.89,2026-12-17 09:43:44
+Mutares SE & Co. KGaA,40008767,DE000A2NB650,"Schley, Dr. Lennart",Vorstand,Aktie,Sonstiges,"18,95 EUR","94.750,00 EUR",2026-12-16,2026-12-10,,2026-12-17 09:17:48,18.95,EUR,94750.0,2026-12-17 09:43:44
+FamiCord AG,40006212,DE000A0BL849,"Baran, Dr. Tomasz",Vorstand,Aktie,Sonstiges,"2,25 EUR","100.001,25 EUR",2026-12-16,2026-12-15,,2026-12-17 09:17:48,2.25,EUR,100001.25,2026-12-17 09:43:44
+Ernst Russ AG,40003565,DE000A161077,Döhle Maritime Services GmbH,in enger Beziehung,Aktie,Kauf,"8,43 EUR","71.834.019,48 EUR",2026-12-16,2026-12-16,,2026-12-17 09:17:48,8.43,EUR,71834019.48,2026-12-17 09:43:44
+Ernst Russ AG,40003565,DE000A161077,Döhle ICL Beteiligungsgesellschaft mbH,in enger Beziehung,Aktie,Verkauf,"8,43 EUR","71.834.019,48 EUR",2026-12-16,2026-12-16,,2026-12-17 09:17:48,8.43,EUR,71834019.48,2026-12-17 09:43:44
 Nexum Group AG,40027033,DE000A41YGA6,"von Bismarck, Johannes",Aufsichtsrat,Aktie,Kauf,"0,77 EUR","3.850,00 EUR",2026-12-16,2026-12-15,XETRA,2026-12-16 17:10:22,0.77,EUR,3850.0,2026-12-16 17:43:34
 Douglas AG,40035581,DE000BEAU1Y4,Lobelia Lux S.à r.l.,in enger Beziehung,Aktie,Kauf,"6,59 EUR","57.810,38 EUR",2026-12-16,2026-12-14,XETRA,2026-12-16 17:05:42,6.59,EUR,57810.38,2026-12-16 17:13:35
 FamiCord AG,40006212,DE000A0BL849,"Baran, Jakub Julian",Vorstand,Aktie,Sonstiges,"2,25 EUR","236.441,25 EUR",2026-12-16,2026-12-15,,2026-12-16 16:37:27,2.25,EUR,236441.25,2026-12-16 16:43:36
