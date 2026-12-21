@@ -1,4 +1,20 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+POB AG,40032072,DE000A12UMB1,"Reinhardt, Tobias",Vorstand,Aktie,Sonstiges,"0,50 EUR","66.667,00 EUR",2026-12-21,2026-12-17,,2026-12-21 15:36:38,0.5,EUR,66667.0,2026-12-21 15:43:42
+POB AG,40032072,DE000A12UMB1,"Lademann, Denis",Vorstand,Aktie,Sonstiges,"0,50 EUR","66.667,00 EUR",2026-12-21,2026-12-17,,2026-12-21 15:36:38,0.5,EUR,66667.0,2026-12-21 15:43:42
+POB AG,40032072,DE000A12UMB1,"Teig, Matthias",Aufsichtsrat,Aktie,Sonstiges,"0,50 EUR","133.334,00 EUR",2026-12-21,2026-12-17,,2026-12-21 15:36:38,0.5,EUR,133334.0,2026-12-21 15:43:42
+FRoSTA AG,40000841,DE0006069008,"Kuhn, Volker",Aufsichtsrat,Aktie,Kauf,"103,50 EUR","41.400,00 EUR",2026-12-21,2026-12-21,Deutsche Börse Frankfurt,2026-12-21 15:36:38,103.5,EUR,41400.0,2026-12-21 15:43:42
+YOC AG,40004919,DE0005932735,"Breuel, Dr. Nikolaus",Aufsichtsrat,Aktie,Kauf,"4,11 EUR","8.220,00 EUR",2026-12-21,2026-12-17,"Börse Stuttgart,",2026-12-21 15:31:47,4.11,EUR,8220.0,2026-12-21 15:43:42
+YOC AG,40004919,DE0005932735,"Breuel, Dr. Nikolaus",Aufsichtsrat,Aktie,Kauf,"4,12 EUR","2.496,72 EUR",2026-12-21,2026-12-17,Xetra,2026-12-21 15:31:47,4.12,EUR,2496.72,2026-12-21 15:43:42
+YOC AG,40004919,DE0005932735,"Breuel, Dr. Nikolaus",Aufsichtsrat,Aktie,Kauf,"4,12 EUR","5.743,28 EUR",2026-12-21,2026-12-17,Xetra,2026-12-21 15:31:47,4.12,EUR,5743.28,2026-12-21 15:43:42
+YOC AG,40004919,DE0005932735,"Breuel, Dr. Nikolaus",Aufsichtsrat,Aktie,Kauf,"4,11 EUR","2.498,88 EUR",2026-12-21,2026-12-17,Xetra,2026-12-21 15:31:47,4.11,EUR,2498.88,2026-12-21 15:43:42
+YOC AG,40004919,DE0005932735,"Breuel, Dr. Nikolaus",Aufsichtsrat,Aktie,Kauf,"4,11 EUR","1.611,12 EUR",2026-12-21,2026-12-17,Xetra,2026-12-21 15:31:47,4.11,EUR,1611.12,2026-12-21 15:43:42
+2G energy AG,40009489,DE000A0HL8N9,Next-Gen-Energy GmbH & Co. KG,in enger Beziehung,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-19,2026-12-18,,2026-12-21 15:31:47,0.0,EUR,0.0,2026-12-21 15:43:42
+2G energy AG,40009489,DE000A0HL8N9,Christian Grotholt Vermögensverwaltung GmbH & Co. KG,in enger Beziehung,Aktie,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-19,2026-12-18,,2026-12-21 15:31:47,0.0,EUR,0.0,2026-12-21 15:43:42
+Dürr Aktiengesellschaft,40000990,DE0005565204,"Dambeck, Alexandra",Vorstand,Aktie,Kauf,"13,66 EUR","193.989,12 EUR",2026-12-18,2026-12-17,Tradegate,2026-12-21 15:27:19,13.66,EUR,193989.12,2026-12-21 15:43:42
+Dürr Aktiengesellschaft,40000990,DE0005565204,"Weyrauch, Dr. Jochen",Vorstand,Aktie,Kauf,"13,50 EUR","26.992,00 EUR",2026-12-18,2026-12-17,Tradegate,2026-12-21 15:27:19,13.5,EUR,26992.0,2026-12-21 15:43:42
+Dürr Aktiengesellschaft,40000990,DE0005565204,"Weyrauch, Dr. Jochen",Vorstand,Aktie,Kauf,"13,50 EUR","40.500,00 EUR",2026-12-18,2026-12-17,Tradegate,2026-12-21 15:27:19,13.5,EUR,40500.0,2026-12-21 15:43:42
+TUI AG,40001186,DE000TUAG505,"Kiep, Mathias",Vorstand,Aktie,Kauf,"7,04 EUR","10.026,30 EUR",2026-12-18,2026-12-18,Börse Hannover,2026-12-21 15:22:43,7.04,EUR,10026.3,2026-12-21 15:43:42
+Douglas AG,40035581,DE000BEAU1Y4,Lobelia Lux S.à r.l.,in enger Beziehung,Aktie,Kauf,"6,67 EUR","66.694,48 EUR",2026-12-18,2026-12-15,XETRA,2026-12-21 15:18:02,6.67,EUR,66694.48,2026-12-21 15:43:42
 Springer Nature AG & Co. KGaA,40026865,DE000SPG1003,GvH Vermögensverwaltungsgesellschaft XXXIII mbH,in enger Beziehung,Aktie,Sonstiges,"25,05 EUR","2.452.896,00 EUR",2026-12-18,2026-12-16,,2026-12-21 10:35:17,25.05,EUR,2452896.0,2026-12-21 10:43:35
 Springer Nature AG & Co. KGaA,40026865,DE000SPG1003,"Vrancken Peeters, Franciscus",Vorstand,Aktie,Verkauf,"25,05 EUR","1.555.104,00 EUR",2026-12-18,2026-12-16,,2026-12-21 10:30:38,25.05,EUR,1555104.0,2026-12-21 10:43:35
 Springer Nature AG & Co. KGaA,40026865,DE000SPG1003,"Vrancken Peeters, Franciscus",Vorstand,Aktie,Verkauf,"25,05 EUR","2.452.896,00 EUR",2026-12-18,2026-12-16,,2026-12-21 10:30:38,25.05,EUR,2452896.0,2026-12-21 10:43:35
