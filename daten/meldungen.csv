@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+MHP Hotel AG,33000068,DE000A3E5C24,Frehse & Wagner Beteiligungs-GmbH,in enger Beziehung,Aktie,Verkauf,"1,45 EUR","453.896,40 EUR",2026-12-21,2026-12-16,,2026-12-21 15:41:03,1.45,EUR,453896.4,2026-12-21 16:13:46
 POB AG,40032072,DE000A12UMB1,"Reinhardt, Tobias",Vorstand,Aktie,Sonstiges,"0,50 EUR","66.667,00 EUR",2026-12-21,2026-12-17,,2026-12-21 15:36:38,0.5,EUR,66667.0,2026-12-21 15:43:42
 POB AG,40032072,DE000A12UMB1,"Lademann, Denis",Vorstand,Aktie,Sonstiges,"0,50 EUR","66.667,00 EUR",2026-12-21,2026-12-17,,2026-12-21 15:36:38,0.5,EUR,66667.0,2026-12-21 15:43:42
 POB AG,40032072,DE000A12UMB1,"Teig, Matthias",Aufsichtsrat,Aktie,Sonstiges,"0,50 EUR","133.334,00 EUR",2026-12-21,2026-12-17,,2026-12-21 15:36:38,0.5,EUR,133334.0,2026-12-21 15:43:42
