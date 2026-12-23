@@ -1,4 +1,5 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Douglas AG,40035581,DE000BEAU1Y4,Lobelia Lux S.à r.l.,in enger Beziehung,Aktie,Kauf,"6,98 EUR","25.912,25 EUR",2026-12-23,2026-12-18,XETRA,2026-12-23 10:15:54,6.98,EUR,25912.25,2026-12-23 10:43:43
 Smartbroker Holding AG,50053124,DE000A2GS609,"Kolbinger, André",Vorstand,Aktie,Kauf,"6,54 EUR","13.080,00 EUR",2026-12-18,2026-12-04,Tradegate Exchange,2026-12-22 14:30:06,6.54,EUR,13080.0,2026-12-22 14:43:38
 Gerresheimer AG,40006640,DE000A0LD6E6,"Sieger, Markus",Aufsichtsrat,Aktie,Sonstiges,"20,00 EUR","200.000,00 EUR",2026-12-22,2026-12-18,,2026-12-22 13:35:31,20.0,EUR,200000.0,2026-12-22 13:43:50
 Douglas AG,40035581,DE000BEAU1Y4,Lobelia Lux S.à r.l.,in enger Beziehung,Aktie,Kauf,"6,82 EUR","68.202,34 EUR",2026-12-22,2026-12-17,XETRA,2026-12-22 10:09:10,6.82,EUR,68202.34,2026-12-22 10:13:45
