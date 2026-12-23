@@ -1,4 +1,6 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Uzin Utz SE,40000768,DE0007551509,"Utz, Dr. Werner",Aufsichtsrat,Aktie,Kauf,"66,60 EUR","16.450,20 EUR",2026-12-23,2026-12-22,XETRA,2026-12-23 13:27:25,66.6,EUR,16450.2,2026-12-23 13:43:55
+Beno Holding AG,40022640,DE000A11QLP3,3BX GmbH,in enger Beziehung,Aktie,Sonstiges,,,2026-12-23,2026-12-23,,2026-12-23 13:27:25,,,,2026-12-23 13:43:55
 Douglas AG,40035581,DE000BEAU1Y4,Lobelia Lux S.à r.l.,in enger Beziehung,Aktie,Kauf,"6,98 EUR","25.912,25 EUR",2026-12-23,2026-12-18,XETRA,2026-12-23 10:15:54,6.98,EUR,25912.25,2026-12-23 10:43:43
 Smartbroker Holding AG,50053124,DE000A2GS609,"Kolbinger, André",Vorstand,Aktie,Kauf,"6,54 EUR","13.080,00 EUR",2026-12-18,2026-12-04,Tradegate Exchange,2026-12-22 14:30:06,6.54,EUR,13080.0,2026-12-22 14:43:38
 Gerresheimer AG,40006640,DE000A0LD6E6,"Sieger, Markus",Aufsichtsrat,Aktie,Sonstiges,"20,00 EUR","200.000,00 EUR",2026-12-22,2026-12-18,,2026-12-22 13:35:31,20.0,EUR,200000.0,2026-12-22 13:43:50
