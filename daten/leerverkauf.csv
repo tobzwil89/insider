@@ -721,7 +721,7 @@ de,Aurubis AG,DE0006766504,JPMorgan Asset Management (UK) Ltd,False,0.53,2026-09
 de,Aurubis AG,DE0006766504,"AQR Capital Management, LLC",False,0.5,2026-12-04,https://www.quivad.com/action/aurubis-ag
 de,Avalon Advanced Materials Inc,CA05337L5027,Quadrature Capital Limited,False,1.41,2026-08-28,https://www.quivad.com/action/avalon-advanced-materials-inc
 de,B&M European Value Retail S.A.,JE00BVSYJW51,Voleon Capital Management LP,False,0.79,2026-04-20,https://www.quivad.com/action/b-m-european-value-retail-s-a
-de,B&M European Value Retail SA,JE00BVSYJW51,Jupiter Asset Management Limited,False,0.72,2026-03-19,https://www.quivad.com/action/b-m-european-value-retail-sa
+de,B&M European Value Retail S.A.,JE00BVSYJW51,Jupiter Asset Management Limited,False,0.72,2026-03-19,https://www.quivad.com/action/b-m-european-value-retail-s-a
 de,Backblaze INC,US05637B1052,Whitebox Advisors LLC,False,0.54,2026-08-26,https://www.quivad.com/action/backblaze-inc
 de,BayWa Aktiengesellschaft,DE0005194062,LMR Partners LLP,False,0.93,2026-01-13,https://www.quivad.com/action/baywa-aktiengesellschaft
 de,Bayerische Motoren Werke Aktiengesellschaft,DE0005190003,"BlackRock Financial Management, Inc.",False,0.7,2026-12-09,https://www.quivad.com/action/bayerische-motoren-werke-aktiengesellschaft
@@ -918,8 +918,8 @@ de,RENK Group AG,DE000RENK730,Acadian Asset Management LLC,False,0.5,2026-12-08,
 de,Rare Earths Americas Inc.,US75381A1088,Bronte Capital Management Pty Ltd,False,0.53,2026-10-01,https://www.quivad.com/action/rare-earths-americas-inc
 de,Ready Capital Corporation,US75574U8201,"Arrowstreet Capital, Limited Partnership",False,6.75,2026-12-21,https://www.quivad.com/action/ready-capital-corporation
 de,Redcare Pharmacy N.V.,NL0012044747,"D. E. Shaw & Co., L.P.",False,1.99,2026-12-17,https://www.quivad.com/action/redcare-pharmacy-n-v
+de,Redcare Pharmacy N.V.,NL0012044747,JPMorgan Asset Management (UK) Ltd,False,1.58,2026-02-09,https://www.quivad.com/action/redcare-pharmacy-n-v
 de,Redcare Pharmacy N.V.,NL0012044747,Wellington Management International Limited,False,1.31,2026-12-18,https://www.quivad.com/action/redcare-pharmacy-n-v
-de,Redcare Pharmacy NV,NL0012044747,JPMorgan Asset Management (UK) Ltd,False,1.58,2026-02-09,https://www.quivad.com/action/redcare-pharmacy-nv
 de,Rheinmetall Aktiengesellschaft,DE0007030009,"D. E. Shaw & Co., L.P.",False,0.79,2026-11-30,https://www.quivad.com/action/rheinmetall-aktiengesellschaft
 de,Rheinmetall Aktiengesellschaft,DE0007030009,Capital Fund Management SA,False,0.68,2026-12-21,https://www.quivad.com/action/rheinmetall-aktiengesellschaft
 de,Rheinmetall Aktiengesellschaft,DE0007030009,"Two Sigma Investments, LP",False,0.51,2026-12-16,https://www.quivad.com/action/rheinmetall-aktiengesellschaft
@@ -1321,6 +1321,7 @@ fr,X-Fab Silicon Foundries SE,BE0974310428,Jpmorgan Asset Management (UK) Limite
 gb,3I Group PLC,GB00B1YW4409,,True,1.42,2026-12-18,https://www.quivad.com/action/3i-group-plc
 gb,80 Mile Plc,GB00BFD3VF20,,True,0.79,2026-12-09,https://www.quivad.com/action/80-mile-plc
 gb,A.G. BARR plc,GB00B6XZKY75,,True,1.38,2026-12-15,https://www.quivad.com/action/a-g-barr-plc
+gb,AB Dynamics PLC,GB00B9GQVG73,,True,0.3,2026-12-08,https://www.quivad.com/action/ab-dynamics-plc
 gb,AEP Plantations PLC,GB00BWPD4D87,,True,0.58,2026-12-02,https://www.quivad.com/action/aep-plantations-plc
 gb,AEW UK Reit PLC,GB00BWD24154,,True,1.02,2026-11-04,https://www.quivad.com/action/aew-uk-reit-plc
 gb,AFC Energy PLC,GB00B18S7B29,,True,2.84,2026-12-14,https://www.quivad.com/action/afc-energy-plc
@@ -1328,6 +1329,8 @@ gb,AO World PLC,GB00BJTNFH41,,True,0.71,2026-12-15,https://www.quivad.com/action
 gb,ASR Nederland N.V.,NL0011872643,,True,2.03,2026-12-18,https://www.quivad.com/action/asr-nederland-n-v
 gb,Aberdeen Group plc,GB00BF8Q6K64,,True,2.84,2026-12-15,https://www.quivad.com/action/aberdeen-group-plc
 gb,Accelleron Industries AG,CH1169360919,,True,0.93,2026-12-15,https://www.quivad.com/action/accelleron-industries-ag
+gb,Admiral Group PLC,GB00B02J6398,,True,1.78,2026-12-04,https://www.quivad.com/action/admiral-group-plc
+gb,Advanced Medical Solutions Group PLC,GB0004536594,,True,1.6,2026-10-28,https://www.quivad.com/action/advanced-medical-solutions-group-plc
 gb,Afentra PLC,GB00B4X3Q493,,True,0.22,2026-12-17,https://www.quivad.com/action/afentra-plc
 gb,Alfa Financial Software Holdings PLC,GB00BDHXPG30,,True,0.58,2026-11-19,https://www.quivad.com/action/alfa-financial-software-holdings-plc
 gb,Allianz Technology Trust PLC,GB00BNG2M159,,True,0.28,2026-12-18,https://www.quivad.com/action/allianz-technology-trust-plc
@@ -1338,6 +1341,7 @@ gb,Applied Nutrition plc,GB00BPVDXX64,,True,1.07,2026-12-16,https://www.quivad.c
 gb,Ashmore Group PLC,GB00B132NW22,,True,4.53,2026-12-15,https://www.quivad.com/action/ashmore-group-plc
 gb,Ashtead Group Public Limited Company,GB0000536739,,True,0.51,2026-03-02,https://www.quivad.com/action/ashtead-group-public-limited-company
 gb,Ashtead Technology Holdings PLC,GB00BLH42507,,True,0.49,2026-06-29,https://www.quivad.com/action/ashtead-technology-holdings-plc
+gb,Asos PLC,GB0030927254,,True,1.03,2026-12-10,https://www.quivad.com/action/asos-plc
 gb,Associated British Foods PLC,GB0006731235,,True,4.05,2026-12-18,https://www.quivad.com/action/associated-british-foods-plc
 gb,Aston Martin Lagonda Global Holdings PLC,GB00BN7CG237,,True,4.05,2026-12-16,https://www.quivad.com/action/aston-martin-lagonda-global-holdings-plc
 gb,Atalaya Mining PLC,CY0106002112,,True,2.05,2026-12-15,https://www.quivad.com/action/atalaya-mining-plc
@@ -1346,6 +1350,7 @@ gb,Auction Technology Group PLC,GB00BMVQDZ64,,True,1.67,2026-12-17,https://www.q
 gb,Auto Trader Group PLC,GB00BVYVFW23,,True,4.59,2026-12-18,https://www.quivad.com/action/auto-trader-group-plc
 gb,Avacta Group PLC,GB00BYYW9G87,,True,1.77,2026-12-11,https://www.quivad.com/action/avacta-group-plc
 gb,Aviva PLC,GB00BPQY8M80,,True,0.69,2026-06-26,https://www.quivad.com/action/aviva-plc
+gb,Avolta AG,CH0023405456,,True,1.99,2026-12-10,https://www.quivad.com/action/avolta-ag
 gb,Avon Technologies PLC,GB0000667013,,True,1.19,2026-12-17,https://www.quivad.com/action/avon-technologies-plc
 gb,Ayvens,FR0013258662,,True,4.74,2026-12-18,https://www.quivad.com/action/ayvens
 gb,B&M European Value Retail PLC,JE00BVSYJW51,,True,4.0,2026-12-18,https://www.quivad.com/action/b-m-european-value-retail-plc
@@ -1366,7 +1371,9 @@ gb,Bezant Resources PLC,GB00B1CKQD97,,True,0.2,2026-12-07,https://www.quivad.com
 gb,Blackrock World Mining Trust PLC,GB0005774855,,True,0.69,2026-11-11,https://www.quivad.com/action/blackrock-world-mining-trust-plc
 gb,Bloomsbury Publishing PLC,GB0033147751,,True,3.48,2026-12-18,https://www.quivad.com/action/bloomsbury-publishing-plc
 gb,Bluebird Mining Ventures LTD,VGG118701058,,True,0.32,2025-06-20,https://www.quivad.com/action/bluebird-mining-ventures-ltd
+gb,Bodycote PLC,GB00B3FLWH99,,True,0.22,2026-11-10,https://www.quivad.com/action/bodycote-plc
 gb,"Boku, INC.",USU7744C1063,,True,0.38,2026-09-29,https://www.quivad.com/action/boku-inc
+gb,Boohoo Group PLC,JE00BG6L7297,,True,1.29,2026-09-18,https://www.quivad.com/action/boohoo-group-plc
 gb,Breedon Group Plc,GB00BM8NFJ84,,True,10.52,2026-12-18,https://www.quivad.com/action/breedon-group-plc
 gb,Brickability Group PLC,GB00BK63S759,,True,0.4,2026-11-30,https://www.quivad.com/action/brickability-group-plc
 gb,Bridgepoint Group PLC,GB00BND88V85,,True,2.1,2026-12-15,https://www.quivad.com/action/bridgepoint-group-plc
@@ -1374,8 +1381,10 @@ gb,British American Tobacco P.L.C.,GB0002875804,,True,0.3,2026-11-24,https://www
 gb,British Land Company Public Limited Company(The),GB0001367019,,True,4.27,2026-12-18,https://www.quivad.com/action/british-land-company-public-limited-company-the
 gb,Bunzl Public Limited Company,GB00B0744B38,,True,3.84,2026-12-18,https://www.quivad.com/action/bunzl-public-limited-company
 gb,Burberry Group PLC,GB0031743007,,True,7.48,2026-12-18,https://www.quivad.com/action/burberry-group-plc
+gb,Bureau Veritas,FR0006174348,,True,1.1,2026-11-27,https://www.quivad.com/action/bureau-veritas
 gb,Bytes Technology Group PLC,GB00BMH18Q19,,True,1.48,2026-12-17,https://www.quivad.com/action/bytes-technology-group-plc
 gb,C & C Group Public Limited Company,IE00B010DT83,,True,2.07,2026-11-25,https://www.quivad.com/action/c-c-group-public-limited-company
+gb,CLS Holdings PLC,GB00BF044593,,True,0.6,2026-09-24,https://www.quivad.com/action/cls-holdings-plc
 gb,CMC Markets PLC,GB00B14SKR37,,True,1.34,2026-12-10,https://www.quivad.com/action/cmc-markets-plc
 gb,CVS Group Plc,GB00B2863827,,True,6.82,2026-12-18,https://www.quivad.com/action/cvs-group-plc
 gb,Canal+,FR001400T0D6,,True,0.78,2026-12-15,https://www.quivad.com/action/canal
@@ -1391,15 +1400,19 @@ gb,Chesnara PLC,GB00B00FPT80,,True,2.34,2026-12-10,https://www.quivad.com/action
 gb,Chocoladefabriken Lindt & Sprüngli AG,CH0010570767,,True,5.23,2026-12-18,https://www.quivad.com/action/chocoladefabriken-lindt-sprungli-ag
 gb,Close Brothers Group PLC,GB0007668071,,True,3.7,2026-12-18,https://www.quivad.com/action/close-brothers-group-plc
 gb,Coats Group PLC,GB00B4YZN328,,True,6.69,2026-12-18,https://www.quivad.com/action/coats-group-plc
+gb,Coca-Cola Europacific Partners PLC,GB00BDCPN049,,True,2.04,2026-12-17,https://www.quivad.com/action/coca-cola-europacific-partners-plc
 gb,Coca-Cola HBC AG,CH0198251305,,True,0.7,2026-12-15,https://www.quivad.com/action/coca-cola-hbc-ag
 gb,Cohort PLC,GB00B0YD2B94,,True,1.4,2026-12-18,https://www.quivad.com/action/cohort-plc
 gb,Computacenter PLC,GB00BV9FP302,,True,0.32,2025-08-05,https://www.quivad.com/action/computacenter-plc
 gb,Conduit Holdings Limited,BMG243851091,,True,0.67,2026-12-07,https://www.quivad.com/action/conduit-holdings-limited
 gb,Convatec Group PLC,GB00BD3VFW73,,True,2.16,2026-12-18,https://www.quivad.com/action/convatec-group-plc
+gb,Costain Group PLC,GB00B64NSP76,,True,1.57,2026-12-10,https://www.quivad.com/action/costain-group-plc
 gb,Craneware PLC,GB00B2425G68,,True,1.89,2026-12-17,https://www.quivad.com/action/craneware-plc
 gb,Cranswick PLC,GB0002318888,,True,1.09,2026-12-18,https://www.quivad.com/action/cranswick-plc
 gb,Crest Nicholson Holdings PLC,GB00B8VZXT93,,True,14.29,2026-12-18,https://www.quivad.com/action/crest-nicholson-holdings-plc
 gb,Croda International Public Limited Company,GB00BJFFLV09,,True,1.99,2026-12-17,https://www.quivad.com/action/croda-international-public-limited-company
+gb,Currys PLC,GB00B4Y7R145,,True,1.14,2026-12-17,https://www.quivad.com/action/currys-plc
+gb,DCC Public Limited Company,IE0002424939,,True,0.24,2026-11-05,https://www.quivad.com/action/dcc-public-limited-company
 gb,DFS Furniture PLC,GB00BTC0LB89,,True,0.33,2026-12-09,https://www.quivad.com/action/dfs-furniture-plc
 gb,DR. Martens PLC,GB00BL6NGV24,,True,4.97,2026-12-16,https://www.quivad.com/action/dr-martens-plc
 gb,Defence Holdings PLC,GB00BMWVF760,,True,0.37,2026-12-18,https://www.quivad.com/action/defence-holdings-plc
@@ -1409,18 +1422,27 @@ gb,Diploma PLC,GB0001826634,,True,2.3,2026-12-17,https://www.quivad.com/action/d
 gb,Discoverie Group PLC,GB0000055888,,True,1.74,2026-12-18,https://www.quivad.com/action/discoverie-group-plc
 gb,Diversified Energy Company,US25520W1071,,True,11.61,2026-12-18,https://www.quivad.com/action/diversified-energy-company
 gb,Domino'S Pizza Group PLC,GB00BYN59130,,True,8.44,2026-12-14,https://www.quivad.com/action/domino-s-pizza-group-plc
+gb,Dormakaba Holding AG,CH1486524122,,True,0.49,2026-11-20,https://www.quivad.com/action/dormakaba-holding-ag
 gb,Drax Group PLC,GB00B1VNSX38,,True,0.95,2026-12-18,https://www.quivad.com/action/drax-group-plc
+gb,Dunelm Group PLC,GB00B1CKQ739,,True,2.9,2026-11-05,https://www.quivad.com/action/dunelm-group-plc
 gb,ECO (Atlantic) OIL & GAS LTD.,CA27887W1005,,True,0.28,2026-11-30,https://www.quivad.com/action/eco-atlantic-oil-gas-ltd
 gb,Easyjet PLC,GB00B7KR2P84,,True,1.28,2026-12-18,https://www.quivad.com/action/easyjet-plc
 gb,Ecora Royalties PLC,GB0006449366,,True,1.09,2026-12-14,https://www.quivad.com/action/ecora-royalties-plc
+gb,Elementis PLC,GB0002418548,,True,0.2,2026-11-23,https://www.quivad.com/action/elementis-plc
+gb,Empire Metals Limited,VGG3036T1012,,True,0.2,2026-09-15,https://www.quivad.com/action/empire-metals-limited
 gb,Endeavour Mining PLC,GB00BL6K5J42,,True,1.9,2026-12-16,https://www.quivad.com/action/endeavour-mining-plc
 gb,Energean PLC,GB00BG12Y042,,True,5.51,2026-12-18,https://www.quivad.com/action/energean-plc
 gb,Enquest PLC,GB00B635TG28,,True,1.08,2026-12-18,https://www.quivad.com/action/enquest-plc
+gb,Entain PLC,IM00B5VQMV65,,True,3.64,2026-12-10,https://www.quivad.com/action/entain-plc
 gb,Epiroc Aktiebolag,SE0015658109,,True,1.52,2026-12-18,https://www.quivad.com/action/epiroc-aktiebolag
+gb,Essentra PLC,GB00B0744359,,True,2.56,2026-11-11,https://www.quivad.com/action/essentra-plc
 gb,Eurowag Group plc,GB00BLGXWY71,,True,0.59,2026-10-21,https://www.quivad.com/action/eurowag-group-plc
 gb,Everplay Group Plc,GB00BYVX2X20,,True,0.5,2026-11-17,https://www.quivad.com/action/everplay-group-plc
 gb,Evoke plc,GI000A0F6407,,True,1.1,2026-12-17,https://www.quivad.com/action/evoke-plc
+gb,Evonik Industries AG,DE000EVNK013,,True,1.28,2026-11-20,https://www.quivad.com/action/evonik-industries-ag
 gb,Experian PLC,GB00B19NLV48,,True,2.0,2026-12-17,https://www.quivad.com/action/experian-plc
+gb,FDM Group (Holdings) PLC,GB00BLWDVP51,,True,0.3,2026-06-08,https://www.quivad.com/action/fdm-group-holdings-plc
+gb,FRP Advisory Group PLC,GB00BL9BW044,,True,0.4,2026-09-16,https://www.quivad.com/action/frp-advisory-group-plc
 gb,Ferrexpo PLC,GB00B1XH2C03,,True,0.29,2026-12-11,https://www.quivad.com/action/ferrexpo-plc
 gb,Ferro-Alloy Resources Limited,GG00BGDYDZ69,,True,0.2,2026-11-26,https://www.quivad.com/action/ferro-alloy-resources-limited
 gb,Fevertree Drinks PLC,GB00BRJ9BJ26,,True,3.14,2026-12-18,https://www.quivad.com/action/fevertree-drinks-plc
@@ -1434,9 +1456,11 @@ gb,Forterra PLC,GB00BYYW3C20,,True,7.47,2026-12-18,https://www.quivad.com/action
 gb,Frasers Group PLC,GB00B1QH8P22,,True,0.69,2026-12-15,https://www.quivad.com/action/frasers-group-plc
 gb,Fresnillo PLC,GB00B2QPKJ12,,True,0.2,2026-12-17,https://www.quivad.com/action/fresnillo-plc
 gb,Funding Circle Holdings PLC,GB00BG0TPX62,,True,0.63,2026-11-23,https://www.quivad.com/action/funding-circle-holdings-plc
+gb,Future PLC,GB00BYZN9041,,True,4.12,2026-12-14,https://www.quivad.com/action/future-plc
 gb,GB Group PLC,GB0006870611,,True,5.23,2026-12-17,https://www.quivad.com/action/gb-group-plc
 gb,GSK Plc,GB00BN7SWP63,,True,0.82,2026-12-18,https://www.quivad.com/action/gsk-plc
 gb,Games Workshop Group PLC,GB0003718474,,True,1.0,2026-12-09,https://www.quivad.com/action/games-workshop-group-plc
+gb,Gamma Communications PLC,GB00BQS10J50,,True,0.2,2026-11-09,https://www.quivad.com/action/gamma-communications-plc
 gb,Genuit Group PLC,GB00BKRC5K31,,True,12.36,2026-12-18,https://www.quivad.com/action/genuit-group-plc
 gb,Genus PLC,GB0002074580,,True,2.69,2026-12-18,https://www.quivad.com/action/genus-plc
 gb,Georgia Capital PLC,GB00BF4HYV08,,True,0.92,2026-12-18,https://www.quivad.com/action/georgia-capital-plc
@@ -1445,6 +1469,7 @@ gb,Golden Metal Resources PLC,GB00BPQY8R36,,True,0.4,2026-12-15,https://www.quiv
 gb,Goodwin PLC,GB0003781050,,True,4.05,2026-12-18,https://www.quivad.com/action/goodwin-plc
 gb,Gore Street Energy Storage Fund PLC,GB00BG0P0V73,,True,0.2,2026-11-20,https://www.quivad.com/action/gore-street-energy-storage-fund-plc
 gb,Grainger PLC,GB00B04V1276,,True,4.04,2026-12-18,https://www.quivad.com/action/grainger-plc
+gb,Great Portland Estates P L C,GB00BF5H9P87,,True,4.94,2026-12-17,https://www.quivad.com/action/great-portland-estates-p-l-c
 gb,Greatland Resources Limited,AU0000397705,,True,2.26,2026-12-18,https://www.quivad.com/action/greatland-resources-limited
 gb,Greencore Group PLC,IE0003864109,,True,2.38,2026-12-17,https://www.quivad.com/action/greencore-group-plc
 gb,Greggs PLC,GB00B63QSB39,,True,3.76,2026-12-17,https://www.quivad.com/action/greggs-plc
@@ -1453,29 +1478,41 @@ gb,Gulf Marine Services PLC,GB00BJVWTM27,,True,0.5,2026-12-09,https://www.quivad
 gb,Haleon PLC,GB00BMX86B70,,True,0.7,2026-11-24,https://www.quivad.com/action/haleon-plc
 gb,Halfords Group PLC,GB00B012TP20,,True,0.69,2026-12-03,https://www.quivad.com/action/halfords-group-plc
 gb,Halma Public Limited Company,GB0004052071,,True,1.5,2026-12-18,https://www.quivad.com/action/halma-public-limited-company
+gb,Hammerson PLC,GB00BRJQ8J25,,True,2.54,2026-11-04,https://www.quivad.com/action/hammerson-plc
 gb,Hansa Investment Company Limited,BMG428941089,,True,0.48,2025-11-25,https://www.quivad.com/action/hansa-investment-company-limited
 gb,Harbour Energy PLC,GB00BMBVGQ36,,True,1.41,2026-12-18,https://www.quivad.com/action/harbour-energy-plc
+gb,Hays PLC,GB0004161021,,True,0.63,2026-10-16,https://www.quivad.com/action/hays-plc
 gb,Headlam Group PLC,GB0004170089,,True,0.49,2026-07-30,https://www.quivad.com/action/headlam-group-plc
 gb,Helical PLC,GB00BT5GNW84,,True,0.29,2026-11-13,https://www.quivad.com/action/helical-plc
 gb,Helios Towers PLC,GB00BJVQC708,,True,1.48,2026-12-18,https://www.quivad.com/action/helios-towers-plc
 gb,Henry Boot PLC,GB0001110096,,True,0.71,2026-12-16,https://www.quivad.com/action/henry-boot-plc
 gb,Hgcapital Trust PLC,GB00BJ0LT190,,True,2.37,2026-12-09,https://www.quivad.com/action/hgcapital-trust-plc
+gb,Hikma Pharmaceuticals Public Limited Company,GB00B0LCW083,,True,1.08,2026-12-11,https://www.quivad.com/action/hikma-pharmaceuticals-public-limited-company
+gb,Hill & Smith PLC,GB0004270301,,True,0.46,2026-11-26,https://www.quivad.com/action/hill-smith-plc
 gb,Hilton Food Group PLC,GB00B1V9NW54,,True,3.95,2026-12-10,https://www.quivad.com/action/hilton-food-group-plc
 gb,Hiscox LTD,BMG4593F1389,,True,2.2,2026-12-15,https://www.quivad.com/action/hiscox-ltd
+gb,Hochschild Mining PLC,GB00B1FW5029,,True,1.38,2026-12-17,https://www.quivad.com/action/hochschild-mining-plc
+gb,Hollywood Bowl Group PLC,GB00BD0NVK62,,True,2.39,2026-12-15,https://www.quivad.com/action/hollywood-bowl-group-plc
 gb,Howden Joinery Group Plc,GB0005576813,,True,5.26,2026-12-18,https://www.quivad.com/action/howden-joinery-group-plc
 gb,Hunting PLC,GB0004478896,,True,4.32,2026-12-08,https://www.quivad.com/action/hunting-plc
+gb,ICG Plc,GB00BYT1DJ19,,True,0.56,2026-07-28,https://www.quivad.com/action/icg-plc
+gb,IMI PLC,GB00BGLP8L22,,True,0.59,2026-12-09,https://www.quivad.com/action/imi-plc
+gb,IP Group PLC,GB00B128J450,,True,0.84,2026-07-29,https://www.quivad.com/action/ip-group-plc
 gb,IQE PLC,GB0009619924,,True,2.02,2026-12-14,https://www.quivad.com/action/iqe-plc
 gb,ITM Power PLC,GB00B0130H42,,True,3.07,2026-12-18,https://www.quivad.com/action/itm-power-plc
 gb,ITV PLC,GB0033986497,,True,3.68,2026-12-17,https://www.quivad.com/action/itv-plc
 gb,Ibstock PLC,GB00BYXJC278,,True,15.55,2026-12-18,https://www.quivad.com/action/ibstock-plc
 gb,Impax Asset Management Group PLC,GB0004905260,,True,1.44,2026-12-18,https://www.quivad.com/action/impax-asset-management-group-plc
+gb,Imperial Brands PLC,GB0004544929,,True,0.2,2026-12-11,https://www.quivad.com/action/imperial-brands-plc
 gb,Inchcape Plc,GB00B61TVQ02,,True,3.47,2026-12-17,https://www.quivad.com/action/inchcape-plc
 gb,Informa PLC,GB00BMJ6DW54,,True,3.25,2026-12-18,https://www.quivad.com/action/informa-plc
 gb,Integrafin Holdings PLC,GB00BD45SH49,,True,0.39,2026-06-03,https://www.quivad.com/action/integrafin-holdings-plc
 gb,Intercontinental Hotels Group PLC,GB00BHJYC057,,True,1.45,2026-12-17,https://www.quivad.com/action/intercontinental-hotels-group-plc
+gb,"International Consolidated Airlines Group, S.A.",ES0177542018,,True,0.81,2026-12-01,https://www.quivad.com/action/international-consolidated-airlines-group-s-a
 gb,International Personal Finance PLC,GB00B1YKG049,,True,0.78,2026-03-10,https://www.quivad.com/action/international-personal-finance-plc
 gb,International Workplace Group plc,JE00BYVQYS01,,True,4.15,2026-12-10,https://www.quivad.com/action/international-workplace-group-plc
 gb,Intertek Group PLC,GB0031638363,,True,0.54,2026-12-18,https://www.quivad.com/action/intertek-group-plc
+gb,Investec PLC,GB00B17BBQ50,,True,0.21,2026-10-07,https://www.quivad.com/action/investec-plc
 gb,J D Wetherspoon PLC,GB0001638955,,True,2.0,2026-12-17,https://www.quivad.com/action/j-d-wetherspoon-plc
 gb,J Sainsbury PLC,GB00B019KW72,,True,7.74,2026-12-18,https://www.quivad.com/action/j-sainsbury-plc
 gb,JD Sports Fashion PLC,GB00BM8Q5M07,,True,2.72,2026-12-18,https://www.quivad.com/action/jd-sports-fashion-plc
@@ -1484,6 +1521,7 @@ gb,Jersey OIL and GAS PLC,GB00BYN5YK77,,True,0.2,2026-04-28,https://www.quivad.c
 gb,Jet2 Plc,GB00B1722W11,,True,2.55,2026-12-18,https://www.quivad.com/action/jet2-plc
 gb,Johnson Matthey PLC,GB00BTQHVY80,,True,3.7,2026-12-17,https://www.quivad.com/action/johnson-matthey-plc
 gb,Johnson Service Group Plc,GB0004762810,,True,4.76,2026-12-21,https://www.quivad.com/action/johnson-service-group-plc
+gb,Jpmorgan European Growth & Income PLC,GB00BPR9Y246,,True,0.2,2026-10-21,https://www.quivad.com/action/jpmorgan-european-growth-income-plc
 gb,Jubilee Metals Group PLC,GB0031852162,,True,0.3,2026-12-14,https://www.quivad.com/action/jubilee-metals-group-plc
 gb,Julius Baer Gruppe AG,CH0102484968,,True,2.25,2026-12-17,https://www.quivad.com/action/julius-baer-gruppe-ag
 gb,Jupiter Fund Management PLC,GB00B53P2009,,True,0.5,2026-12-16,https://www.quivad.com/action/jupiter-fund-management-plc
@@ -1501,12 +1539,16 @@ gb,LAW Debenture Corporation Plc(The),GB0031429219,,True,0.37,2026-11-03,https:/
 gb,LSL Property Services PLC,GB00B1G5HX72,,True,0.49,2026-12-10,https://www.quivad.com/action/lsl-property-services-plc
 gb,Lancashire Holdings Limited,BMG5361W1047,,True,0.5,2026-12-15,https://www.quivad.com/action/lancashire-holdings-limited
 gb,Land Securities Group PLC,GB00BYW0PQ60,,True,5.56,2026-12-18,https://www.quivad.com/action/land-securities-group-plc
+gb,Landis+Gyr Group AG,CH0371153492,,True,2.96,2026-12-15,https://www.quivad.com/action/landis-gyr-group-ag
 gb,Legal & General Group PLC,GB0005603997,,True,4.87,2026-12-18,https://www.quivad.com/action/legal-general-group-plc
 gb,Lion Finance Group PLC,GB00BF4HYT85,,True,1.71,2026-12-18,https://www.quivad.com/action/lion-finance-group-plc
 gb,Liontrust Asset Management PLC,GB0007388407,,True,0.7,2026-12-11,https://www.quivad.com/action/liontrust-asset-management-plc
 gb,Londonmetric Property PLC,GB00B4WFW713,,True,1.55,2026-12-14,https://www.quivad.com/action/londonmetric-property-plc
 gb,Lowland Investment Company P L C,GB00BNXGHS27,,True,0.6,2025-07-03,https://www.quivad.com/action/lowland-investment-company-p-l-c
+gb,Luceco PLC,GB00BZC0LP49,,True,0.6,2026-07-31,https://www.quivad.com/action/luceco-plc
 gb,M&C Saatchi PLC,GB00B01F7T14,,True,0.2,2026-09-08,https://www.quivad.com/action/m-c-saatchi-plc
+gb,M&G PLC,GB00BKFB1C65,,True,0.76,2026-11-18,https://www.quivad.com/action/m-g-plc
+gb,M.P. Evans Group PLC,GB0007538100,,True,0.39,2026-09-02,https://www.quivad.com/action/m-p-evans-group-plc
 gb,MAN Group PLC,JE00BJ1DLW90,,True,1.65,2026-12-15,https://www.quivad.com/action/man-group-plc
 gb,ME Group International PLC,GB0008481250,,True,2.65,2026-12-02,https://www.quivad.com/action/me-group-international-plc
 gb,MJ Gleeson PLC,GB00BRKD9Z53,,True,1.46,2026-12-01,https://www.quivad.com/action/mj-gleeson-plc
@@ -1516,23 +1558,30 @@ gb,Marston'S PLC,GB00B1JQDM80,,True,0.2,2026-12-15,https://www.quivad.com/action
 gb,Melrose Industries PLC,GB00BNGDN821,,True,3.83,2026-12-18,https://www.quivad.com/action/melrose-industries-plc
 gb,Metlen Energy & Metals Plc,GB00BTQGS779,,True,6.04,2026-12-16,https://www.quivad.com/action/metlen-energy-metals-plc
 gb,Metro Bank Holdings Plc,GB00BMX3W479,,True,1.4,2026-12-07,https://www.quivad.com/action/metro-bank-holdings-plc
+gb,Mobico Group PLC,GB0006215205,,True,2.04,2026-12-16,https://www.quivad.com/action/mobico-group-plc
 gb,Molten Ventures PLC,GB00BY7QYJ50,,True,2.41,2026-12-18,https://www.quivad.com/action/molten-ventures-plc
 gb,Mondi PLC,GB00BMWC6P49,,True,7.74,2026-12-18,https://www.quivad.com/action/mondi-plc
 gb,Montana Aerospace AG,CH1110425654,,True,0.8,2026-12-18,https://www.quivad.com/action/montana-aerospace-ag
+gb,Mony Group PLC,GB00B1ZBKY84,,True,1.4,2026-12-14,https://www.quivad.com/action/mony-group-plc
 gb,Moonpig Group PLC,GB00BMT9K014,,True,6.94,2026-12-18,https://www.quivad.com/action/moonpig-group-plc
 gb,Morgan Advanced Materials PLC,GB0006027295,,True,1.31,2026-12-16,https://www.quivad.com/action/morgan-advanced-materials-plc
+gb,Morgan Sindall Group PLC,GB0008085614,,True,0.3,2026-08-25,https://www.quivad.com/action/morgan-sindall-group-plc
 gb,Mortgage Advice Bureau (Holdings) PLC,GB00BQSBH502,,True,5.44,2026-12-17,https://www.quivad.com/action/mortgage-advice-bureau-holdings-plc
 gb,Munchener Ruck AG,DE0008430026,,True,0.55,2026-11-30,https://www.quivad.com/action/munchener-ruck-ag
 gb,Murray International Trust PLC,GB00BQZCCB79,,True,0.82,2026-11-13,https://www.quivad.com/action/murray-international-trust-plc
+gb,NATWEST GROUP Plc,GB00BM8PJY71,,True,0.2,2026-10-28,https://www.quivad.com/action/natwest-group-plc
+gb,NCC Group PLC,GB00B01QGK86,,True,1.47,2026-12-11,https://www.quivad.com/action/ncc-group-plc
 gb,NN Group N.V.,NL0010773842,,True,0.4,2026-11-25,https://www.quivad.com/action/nn-group-n-v
 gb,National Grid PLC,GB00BDR05C01,,True,0.4,2026-11-19,https://www.quivad.com/action/national-grid-plc
 gb,NeoTerra Group PLC,GB00BFZNKV91,,True,0.31,2026-02-12,https://www.quivad.com/action/neoterra-group-plc
+gb,Newriver Reit PLC,GB00BD7XPJ64,,True,0.77,2026-08-03,https://www.quivad.com/action/newriver-reit-plc
 gb,Next 15 Group PLC,GB0030026057,,True,1.57,2026-12-17,https://www.quivad.com/action/next-15-group-plc
 gb,Ninety ONE PLC,GB00BJHPLV88,,True,0.5,2026-12-04,https://www.quivad.com/action/ninety-one-plc
 gb,ON the Beach Group PLC,GB00BYM1K758,,True,4.64,2026-12-18,https://www.quivad.com/action/on-the-beach-group-plc
 gb,OSB Group PLC,GB00BLDRH360,,True,2.29,2026-12-16,https://www.quivad.com/action/osb-group-plc
 gb,Ocado Group PLC,GB00B3MBS747,,True,11.07,2026-12-17,https://www.quivad.com/action/ocado-group-plc
 gb,Optima Health PLC,GB00BRSCY602,,True,0.21,2026-05-05,https://www.quivad.com/action/optima-health-plc
+gb,Oxford Biomedica PLC,GB00BDFBVT43,,True,6.9,2026-12-16,https://www.quivad.com/action/oxford-biomedica-plc
 gb,Oxford Instruments PLC,GB0006650450,,True,0.88,2026-12-18,https://www.quivad.com/action/oxford-instruments-plc
 gb,Oxford Nanopore Technologies PLC,GB00BP6S8Z30,,True,2.77,2026-12-18,https://www.quivad.com/action/oxford-nanopore-technologies-plc
 gb,PLUS500 LTD,IL0011284465,,True,0.4,2026-10-30,https://www.quivad.com/action/plus500-ltd
@@ -1546,8 +1595,10 @@ gb,Paragon Banking Group PLC,GB00B2NGPM57,,True,1.37,2026-12-15,https://www.quiv
 gb,Partners Group Holding AG,CH0024608827,,True,8.49,2026-12-18,https://www.quivad.com/action/partners-group-holding-ag
 gb,Paypoint PLC,GB00BVMTNR93,,True,1.9,2026-12-16,https://www.quivad.com/action/paypoint-plc
 gb,Pearson PLC,GB0006776081,,True,4.98,2026-12-18,https://www.quivad.com/action/pearson-plc
+gb,Pennon Group PLC,GB00BNNTLN49,,True,7.95,2026-12-16,https://www.quivad.com/action/pennon-group-plc
 gb,Pensana PLC,GB00BKM0ZJ18,,True,0.3,2026-11-17,https://www.quivad.com/action/pensana-plc
 gb,Persimmon Public Limited Company,GB0006825383,,True,7.57,2026-12-18,https://www.quivad.com/action/persimmon-public-limited-company
+gb,Pets AT Home Group PLC,GB00BJ62K685,,True,0.72,2026-11-18,https://www.quivad.com/action/pets-at-home-group-plc
 gb,Pinewood Technologies Group Plc,GB00BSB7BS06,,True,1.13,2026-05-07,https://www.quivad.com/action/pinewood-technologies-group-plc
 gb,Playtech PLC,IM00B7S9G985,,True,3.37,2026-12-18,https://www.quivad.com/action/playtech-plc
 gb,Polar Capital Global Financials Trust PLC,GB00B9XQT119,,True,0.26,2026-03-13,https://www.quivad.com/action/polar-capital-global-financials-trust-plc
@@ -1561,18 +1612,23 @@ gb,Primary Health Properties PLC,GB00BYRJ5J14,,True,6.22,2026-12-16,https://www.
 gb,"Public Policy Holding Company, INC.",US7444302084,,True,3.28,2026-12-18,https://www.quivad.com/action/public-policy-holding-company-inc
 gb,Puretech Health PLC,GB00BY2Z0H74,,True,2.41,2026-12-16,https://www.quivad.com/action/puretech-health-plc
 gb,Qinetiq Group PLC,GB00B0WMWD03,,True,3.25,2026-12-16,https://www.quivad.com/action/qinetiq-group-plc
+gb,Quilter PLC,GB00BNHSJN34,,True,0.52,2026-11-13,https://www.quivad.com/action/quilter-plc
 gb,R&S Group Holding AG,CH1107979838,,True,7.85,2026-12-18,https://www.quivad.com/action/r-s-group-holding-ag
+gb,RHI Magnesita N.V.,NL0012650360,,True,1.32,2026-12-14,https://www.quivad.com/action/rhi-magnesita-n-v
 gb,RS Group Plc,GB0003096442,,True,2.43,2026-12-18,https://www.quivad.com/action/rs-group-plc
 gb,RWS Holdings PLC,GB00BVFCZV34,,True,1.87,2026-12-18,https://www.quivad.com/action/rws-holdings-plc
 gb,Raspberry PI Holdings PLC,GB00BS3DYQ52,,True,1.7,2026-12-18,https://www.quivad.com/action/raspberry-pi-holdings-plc
 gb,Reach PLC,GB0009039941,,True,6.78,2026-12-18,https://www.quivad.com/action/reach-plc
 gb,Reckitt Benckiser Group PLC,GB00BSZBP530,,True,1.06,2026-12-18,https://www.quivad.com/action/reckitt-benckiser-group-plc
 gb,Regional Reit Limited,GG00BSY2LD72,,True,0.7,2026-12-07,https://www.quivad.com/action/regional-reit-limited
+gb,Relx PLC,GB00B2B0DG97,,True,0.39,2026-09-03,https://www.quivad.com/action/relx-plc
 gb,Renew Holdings PLC.,GB0005359004,,True,0.46,2026-12-17,https://www.quivad.com/action/renew-holdings-plc
 gb,Rentokil Initial PLC,GB00B082RF11,,True,6.45,2026-12-17,https://www.quivad.com/action/rentokil-initial-plc
+gb,Resolute Mining Limited,AU000000RSG6,,True,0.98,2026-11-19,https://www.quivad.com/action/resolute-mining-limited
 gb,Rightmove PLC,GB00BGDT3G23,,True,10.37,2026-12-18,https://www.quivad.com/action/rightmove-plc
 gb,Rio Tinto Plc,GB0007188757,,True,0.5,2026-12-18,https://www.quivad.com/action/rio-tinto-plc
 gb,Robert Walters PLC,GB0008475088,,True,0.49,2026-11-03,https://www.quivad.com/action/robert-walters-plc
+gb,Roche Holding AG,CH0012032113,,True,0.2,2025-01-08,https://www.quivad.com/action/roche-holding-ag
 gb,Rockhopper Exploration PLC,GB00B0FVQX23,,True,3.21,2026-12-15,https://www.quivad.com/action/rockhopper-exploration-plc
 gb,Rosebank Industries Plc,JE00BSBJ5M88,,True,4.35,2026-12-18,https://www.quivad.com/action/rosebank-industries-plc
 gb,SDCL Efficiency Income Trust plc,GB00BGHVZM47,,True,0.68,2026-11-30,https://www.quivad.com/action/sdcl-efficiency-income-trust-plc
@@ -1580,6 +1636,7 @@ gb,SIG Group AG,CH0435377954,,True,1.92,2026-12-17,https://www.quivad.com/action
 gb,SSE PLC,GB0007908733,,True,1.8,2026-12-18,https://www.quivad.com/action/sse-plc
 gb,SSP Group PLC,GB00BGBN7C04,,True,1.86,2026-12-17,https://www.quivad.com/action/ssp-group-plc
 gb,STV Group PLC,GB00B3CX3644,,True,0.31,2026-10-22,https://www.quivad.com/action/stv-group-plc
+gb,Sabre Insurance Group PLC,GB00BYWVDP49,,True,0.3,2026-11-02,https://www.quivad.com/action/sabre-insurance-group-plc
 gb,Safestore Holdings PLC,GB00B1N7Z094,,True,1.59,2026-12-08,https://www.quivad.com/action/safestore-holdings-plc
 gb,Saga PLC,GB00BMX64W89,,True,2.0,2026-12-15,https://www.quivad.com/action/saga-plc
 gb,Sandoz Group AG,CH1243598427,,True,2.06,2026-12-11,https://www.quivad.com/action/sandoz-group-ag
@@ -1588,11 +1645,13 @@ gb,Savills PLC,GB00B135BJ46,,True,2.76,2026-12-18,https://www.quivad.com/action/
 gb,Schindler Holding AG,CH0024638196,,True,0.4,2026-12-17,https://www.quivad.com/action/schindler-holding-ag
 gb,Schroder Japan Trust PLC,GB0008022849,,True,0.2,2026-11-03,https://www.quivad.com/action/schroder-japan-trust-plc
 gb,Schroder Real Estate Investment Trust Limited,GB00B01HM147,,True,0.34,2026-10-14,https://www.quivad.com/action/schroder-real-estate-investment-trust-limited
+gb,Secure Trust Bank Public Limited Company,GB00B6TKHP66,,True,1.04,2026-11-25,https://www.quivad.com/action/secure-trust-bank-public-limited-company
 gb,Segro Public Limited Company,GB00B5ZN1N88,,True,0.39,2026-12-18,https://www.quivad.com/action/segro-public-limited-company
 gb,Seraphim Space Investment Trust PLC,GB00BKPG0138,,True,2.34,2026-12-14,https://www.quivad.com/action/seraphim-space-investment-trust-plc
 gb,Serco Group PLC,GB0007973794,,True,0.59,2026-12-15,https://www.quivad.com/action/serco-group-plc
 gb,Serica Energy PLC,GB00B0CY5V57,,True,3.03,2026-12-18,https://www.quivad.com/action/serica-energy-plc
 gb,Severn Trent PLC,GB00B1FH8J72,,True,2.0,2026-12-18,https://www.quivad.com/action/severn-trent-plc
+gb,Shaftesbury Capital PLC,GB00B62G9D36,,True,1.25,2026-12-04,https://www.quivad.com/action/shaftesbury-capital-plc
 gb,Shawbrook Group plc,GB00BV9DPV21,,True,0.39,2026-10-05,https://www.quivad.com/action/shawbrook-group-plc
 gb,Shell PLC,GB00BP6MXD84,,True,1.19,2026-12-16,https://www.quivad.com/action/shell-plc
 gb,Siegfried Holding AG,CH1429326825,,True,6.42,2026-12-15,https://www.quivad.com/action/siegfried-holding-ag
@@ -1603,24 +1662,34 @@ gb,Sirius Real Estate Limited,GG00B1W3VF54,,True,2.08,2026-12-18,https://www.qui
 gb,Smith & Nephew PLC,GB0009223206,,True,4.75,2026-12-18,https://www.quivad.com/action/smith-nephew-plc
 gb,Smiths Group PLC,GB00B1WY2338,,True,2.23,2026-12-18,https://www.quivad.com/action/smiths-group-plc
 gb,Smiths News PLC,GB00B17WCR61,,True,0.21,2026-07-14,https://www.quivad.com/action/smiths-news-plc
+gb,Softwareone Holding AG,CH0496451508,,True,1.27,2026-12-17,https://www.quivad.com/action/softwareone-holding-ag
+gb,Speedy Hire PLC,GB0000163088,,True,0.2,2026-11-25,https://www.quivad.com/action/speedy-hire-plc
+gb,Spie SA,FR0012757854,,True,3.4,2026-12-03,https://www.quivad.com/action/spie-sa
 gb,Spirax Group PLC,GB00BWFGQN14,,True,2.44,2026-12-18,https://www.quivad.com/action/spirax-group-plc
+gb,Spire Healthcare Group PLC,GB00BNLPYF73,,True,1.35,2026-10-01,https://www.quivad.com/action/spire-healthcare-group-plc
+gb,St. James's Place PLC,GB0007669376,,True,4.78,2026-12-16,https://www.quivad.com/action/st-james-s-place-plc
 gb,Standard Chartered PLC,GB0004082847,,True,0.71,2026-12-18,https://www.quivad.com/action/standard-chartered-plc
 gb,Standard Life plc,GB00BGXQNP29,,True,1.48,2026-12-18,https://www.quivad.com/action/standard-life-plc
+gb,Sthree PLC,GB00B0KM9T71,,True,1.61,2026-12-02,https://www.quivad.com/action/sthree-plc
 gb,Strategic Minerals PLC,GB00B4W8PD74,,True,0.4,2026-10-26,https://www.quivad.com/action/strategic-minerals-plc
 gb,Straumann Holding AG,CH1175448666,,True,3.65,2026-12-16,https://www.quivad.com/action/straumann-holding-ag
 gb,Sunda Energy PLC,GB00B01QGH57,,True,0.32,2026-12-07,https://www.quivad.com/action/sunda-energy-plc
+gb,Supermarket Income Reit PLC,GB00BF345X11,,True,1.16,2026-10-01,https://www.quivad.com/action/supermarket-income-reit-plc
 gb,Swiss Re AG,CH0126881561,,True,1.5,2026-12-15,https://www.quivad.com/action/swiss-re-ag
 gb,Swissquote Group Holding SA,CH1548235246,,True,1.05,2026-12-17,https://www.quivad.com/action/swissquote-group-holding-sa
+gb,Synthomer PLC,GB00BNTVWJ75,,True,1.6,2026-11-24,https://www.quivad.com/action/synthomer-plc
 gb,TBC Bank Group PLC,GB00BYT18307,,True,0.41,2026-12-16,https://www.quivad.com/action/tbc-bank-group-plc
 gb,THE Beauty Tech Group PLC,GB00BTWSXB68,,True,0.76,2026-12-08,https://www.quivad.com/action/the-beauty-tech-group-plc
 gb,THE Berkeley Group Holdings PLC,GB00BP0RGD03,,True,4.9,2026-12-15,https://www.quivad.com/action/the-berkeley-group-holdings-plc
 gb,THE City of London Investment Trust PLC,GB0001990497,,True,0.7,2026-10-15,https://www.quivad.com/action/the-city-of-london-investment-trust-plc
 gb,THE Henderson Smaller Companies Investment Trust PLC,GB0009065060,,True,0.2,2026-10-21,https://www.quivad.com/action/the-henderson-smaller-companies-investment-trust-plc
+gb,THE Rank Group PLC,GB00B1L5QH97,,True,0.7,2026-11-10,https://www.quivad.com/action/the-rank-group-plc
 gb,THE Sage Group PLC.,GB00B8C3BL03,,True,1.15,2026-12-18,https://www.quivad.com/action/the-sage-group-plc
 gb,THE Scottish American Investment Company P L C,GB0007873697,,True,0.2,2026-12-14,https://www.quivad.com/action/the-scottish-american-investment-company-p-l-c
 gb,THE Unite Group PLC,GB0006928617,,True,7.42,2026-12-18,https://www.quivad.com/action/the-unite-group-plc
 gb,THG PLC,GB00BMTV7393,,True,3.62,2026-12-17,https://www.quivad.com/action/thg-plc
 gb,Target Healthcare Reit PLC,GB00BJGTLF51,,True,0.2,2026-03-27,https://www.quivad.com/action/target-healthcare-reit-plc
+gb,Tate & Lyle Public Limited Company,GB00BP92CJ43,,True,2.75,2026-11-26,https://www.quivad.com/action/tate-lyle-public-limited-company
 gb,Taylor Wimpey PLC,GB0008782301,,True,9.65,2026-12-18,https://www.quivad.com/action/taylor-wimpey-plc
 gb,Tecan Group AG,CH0012100191,,True,3.0,2026-12-18,https://www.quivad.com/action/tecan-group-ag
 gb,Telecom Plus PLC,GB0008794710,,True,1.77,2026-12-18,https://www.quivad.com/action/telecom-plus-plc
@@ -1666,6 +1735,13 @@ gb,Yougov PLC,GB00B1VQ6H25,,True,1.18,2026-12-16,https://www.quivad.com/action/y
 gb,Young & CO'S Brewery PLC,GB00B2NDK765,,True,0.52,2026-12-15,https://www.quivad.com/action/young-co-s-brewery-plc
 gb,ZIGUP plc,GB00B41H7391,,True,0.73,2026-12-18,https://www.quivad.com/action/zigup-plc
 gb,Zegona Communications plc,GB00BVGBY890,,True,1.33,2026-12-17,https://www.quivad.com/action/zegona-communications-plc
+gr,"Aktor α.ε. συμ/χων, τεχνικων και ενεργειακων εργων",GRS432003028,Qube Research & Technologies Limited,False,0.79,2026-12-17,https://www.quivad.com/action/aktor-a-e-sym-chon-technikon-kai-energeiakon-ergon
+gr,Bally'S Intralot α.ε.,GRS343313003,Qube Research & Technologies Limited,False,0.7,2026-12-08,https://www.quivad.com/action/bally-s-intralot-a-e
+gr,CrediaBank Ανώνυμη Τραπεζική Εταιρεία,GRS001003052,Qube Research & Technologies Limited,False,0.7,2026-11-24,https://www.quivad.com/action/crediabank-anonymi-trapeziki-etaireia
+gr,Lamda Development α.ε.,GRS245213004,Qube Research & Technologies Limited,False,0.59,2026-11-24,https://www.quivad.com/action/lamda-development-a-e
+gr,Metlen Energy & Metals PLC,GB00BTQGS779,AKO Capital LLP,False,1.22,2026-11-24,https://www.quivad.com/action/metlen-energy-metals-plc
+gr,ανωνυμη εταιρεια αδμηε συμμετοχων,GRS518003009,Qube Research & Technologies Limited,False,0.69,2026-11-05,https://www.quivad.com/action/anonymi-etaireia-admie-symmetochon
+gr,γεκ τερνα α.ε.,GRS145003000,Qube Research & Technologies Limited,False,0.62,2026-12-11,https://www.quivad.com/action/gek-terna-a-e
 ie,AIB Group PLC,IE00BF0L3536,Blackrock Advisors LLC,False,0.6,2026-12-03,https://www.quivad.com/action/aib-group-plc
 ie,Bank of Ireland Group PLC,IE00BD1RP616,Blackrock Advisors LLC,False,0.8,2026-12-15,https://www.quivad.com/action/bank-of-ireland-group-plc
 ie,Bank of Ireland Group PLC,IE00BD1RP616,Blackrock Financial Management INC,False,0.51,2026-12-15,https://www.quivad.com/action/bank-of-ireland-group-plc
@@ -1855,6 +1931,7 @@ nl,Theon International Plc,CY0200751713,"PDT Partners, LLC",False,0.5,2026-10-22
 nl,TomTom N.V.,NL0013332471,JPMorgan Asset Management (UK) Ltd.,False,0.87,2026-11-04,https://www.quivad.com/action/tomtom-n-v
 nl,TomTom N.V.,NL0013332471,Citadel Advisors LLC,False,0.58,2026-11-19,https://www.quivad.com/action/tomtom-n-v
 nl,TomTom N.V.,NL0013332471,Numeric Investors LLC,False,0.56,2026-12-01,https://www.quivad.com/action/tomtom-n-v
+no,3030 DVD AS,NO0010955917,Tower Research Capital (Singapore) PTE. LTD.,False,0.7,2026-12-15,https://www.quivad.com/action/3030-dvd-as
 no,3030 DVD AS,NO0010955917,GSA Capital Partners LLP,False,0.51,2026-12-17,https://www.quivad.com/action/3030-dvd-as
 no,Aker BP,NO0010345853,KGH LTD.,False,1.01,2026-11-20,https://www.quivad.com/action/aker-bp
 no,Aker Solutions,NO0010716582,Oceanic Investment Management Limited,False,0.59,2026-12-08,https://www.quivad.com/action/aker-solutions
@@ -1863,42 +1940,94 @@ no,Arribatec Group ASA,NO0013682948,Citadel Securities (Europe) Limited,False,0.
 no,Autostore Holdings LTD.,BMG0670A1099,"Yiheng Capital Management, L.P.",False,0.56,2026-11-20,https://www.quivad.com/action/autostore-holdings-ltd
 no,BW LPG,SGXZ69436764,Fearnley Asset Management AS,False,0.72,2026-11-18,https://www.quivad.com/action/bw-lpg
 no,Bakkafrost,FO0000000179,Jpmorgan Asset Management (UK) Limited,False,2.21,2026-12-14,https://www.quivad.com/action/bakkafrost
+no,Bakkafrost,FO0000000179,Acadian Asset Management LLC,False,0.69,2026-04-22,https://www.quivad.com/action/bakkafrost
 no,Bakkafrost,FO0000000179,"Arrowstreet Capital, Limited Partnership",False,0.59,2026-12-14,https://www.quivad.com/action/bakkafrost
 no,Borr Drilling Limited,BMG1466R1732,"Arrowstreet Capital, Limited Partnership",False,4.77,2026-12-21,https://www.quivad.com/action/borr-drilling-limited
+no,Borr Drilling Limited,BMG1466R1732,Millennium International Management LP,False,1.04,2026-12-14,https://www.quivad.com/action/borr-drilling-limited
+no,Borr Drilling Limited,BMG1466R1732,XTX Midco Limited,False,0.8,2026-12-11,https://www.quivad.com/action/borr-drilling-limited
+no,Bruton Limited,NO0013036814,Cmdc AS,False,1.23,2026-11-02,https://www.quivad.com/action/bruton-limited
+no,Cadeler PLC,GB00BN49H029,"Arrowstreet Capital, Limited Partnership",False,0.79,2026-11-10,https://www.quivad.com/action/cadeler-plc
+no,Cadeler PLC,GB00BN49H029,Capital Fund Management,False,0.64,2026-11-24,https://www.quivad.com/action/cadeler-plc
+no,Cadeler PLC,GB00BN49H029,"Connor, Clark & Lunn Investment Management LTD.",False,0.54,2026-11-24,https://www.quivad.com/action/cadeler-plc
 no,Cadeler PLC,GB00BN49H029,Qube Research & Technologies Limited,False,0.5,2026-12-21,https://www.quivad.com/action/cadeler-plc
 no,Dellia Group,NO0013755728,GSA Capital Partners LLP,False,0.6,2026-11-26,https://www.quivad.com/action/dellia-group
+no,Dellia Group,NO0013755728,"TWO Sigma Investments, LP",False,0.59,2026-10-28,https://www.quivad.com/action/dellia-group
 no,Desert Control AS,NO0010963275,GSA Capital Partners LLP,False,0.5,2026-12-16,https://www.quivad.com/action/desert-control-as
 no,Elliptic Laboratories ASA,NO0010722283,GSA Capital Partners LLP,False,0.7,2026-12-04,https://www.quivad.com/action/elliptic-laboratories-asa
 no,Endúr,NO0012555459,Jpmorgan Asset Management (UK) Limited,False,0.51,2026-10-14,https://www.quivad.com/action/endur
+no,Envipco Holding N.V.,NL0015000GX8,Jpmorgan Asset Management (UK) Limited,False,1.38,2026-12-08,https://www.quivad.com/action/envipco-holding-n-v
+no,Envipco Holding N.V.,NL0015000GX8,Citadel Advisors LLC,False,0.76,2026-11-20,https://www.quivad.com/action/envipco-holding-n-v
+no,Envipco Holding N.V.,NL0015000GX8,ActusRayPartners Limited,False,0.75,2026-11-24,https://www.quivad.com/action/envipco-holding-n-v
 no,Envipco Holding N.V.,NL0015000GX8,"Worldquant, LLC",False,0.62,2026-12-09,https://www.quivad.com/action/envipco-holding-n-v
 no,Europris,NO0010735343,Capricorn Fund Managers Limited,False,0.61,2026-11-30,https://www.quivad.com/action/europris
 no,Grieg Seafood,NO0010365521,"Arrowstreet Capital, Limited Partnership",False,0.78,2026-12-14,https://www.quivad.com/action/grieg-seafood
+no,Grieg Seafood,NO0010365521,"TWO Sigma Investments, LP",False,0.6,2026-11-18,https://www.quivad.com/action/grieg-seafood
 no,Hexagon Composites,NO0003067902,GSA Capital Partners LLP,False,0.85,2026-11-06,https://www.quivad.com/action/hexagon-composites
 no,Himalaya Shipping LTD,BMG4660A1036,"AQR Capital Management, LLC",False,0.91,2026-12-18,https://www.quivad.com/action/himalaya-shipping-ltd
 no,KID,NO0010743545,"Connor, Clark & Lunn Investment Management LTD.",False,0.8,2026-12-11,https://www.quivad.com/action/kid
+no,KID,NO0010743545,"Arrowstreet Capital, Limited Partnership",False,0.51,2026-05-19,https://www.quivad.com/action/kid
 no,Kitron,NO0003079709,Blackrock Financial Management INC.,False,0.84,2026-12-07,https://www.quivad.com/action/kitron
+no,Link Mobility Group Holding,NO0010894231,"Arrowstreet Capital, Limited Partnership",False,1.98,2026-10-14,https://www.quivad.com/action/link-mobility-group-holding
+no,Link Mobility Group Holding,NO0010894231,Jpmorgan Asset Management (UK) Limited,False,1.68,2026-11-03,https://www.quivad.com/action/link-mobility-group-holding
+no,Link Mobility Group Holding,NO0010894231,Capital Fund Management,False,0.59,2026-12-07,https://www.quivad.com/action/link-mobility-group-holding
 no,Link Mobility Group Holding,NO0010894231,"TWO Sigma Investments, LP",False,0.59,2026-12-21,https://www.quivad.com/action/link-mobility-group-holding
+no,Link Mobility Group Holding,NO0010894231,Tudor Capital Europe LLP,False,0.5,2026-12-08,https://www.quivad.com/action/link-mobility-group-holding
 no,MPC Container Ships,NO0010791353,Fearnley Asset Management AS,False,0.7,2026-12-16,https://www.quivad.com/action/mpc-container-ships
 no,MPC Energy Solutions N.V.,NL0015268814,"Worldquant, LLC",False,0.9,2026-12-21,https://www.quivad.com/action/mpc-energy-solutions-n-v
+no,Magnora,NO0010187032,"Arrowstreet Capital, Limited Partnership",False,2.01,2026-11-30,https://www.quivad.com/action/magnora
+no,Magnora,NO0010187032,Citadel Advisors LLC,False,0.98,2026-12-09,https://www.quivad.com/action/magnora
+no,Magnora,NO0010187032,"TWO Sigma Investments, LP",False,0.97,2026-12-10,https://www.quivad.com/action/magnora
+no,Magnora,NO0010187032,ActusRayPartners Limited,False,0.9,2026-06-02,https://www.quivad.com/action/magnora
 no,Magnora,NO0010187032,GSA Capital Partners LLP,False,0.8,2026-12-14,https://www.quivad.com/action/magnora
 no,Mowi,NO0003054108,Capital Fund Management,False,0.7,2026-12-21,https://www.quivad.com/action/mowi
+no,Mowi,NO0003054108,Jpmorgan Asset Management (UK) Limited,False,0.61,2026-08-11,https://www.quivad.com/action/mowi
+no,Mowi,NO0003054108,"TWO Sigma Investments, LP",False,0.61,2026-09-22,https://www.quivad.com/action/mowi
 no,NEL,NO0010081235,Qube Research & Technologies Limited,False,1.39,2026-12-10,https://www.quivad.com/action/nel
+no,NEL,NO0010081235,Tages Capital LLP,False,0.59,2026-05-15,https://www.quivad.com/action/nel
+no,Norbit,NO0010856511,Blackrock Financial Management INC.,False,0.7,2026-11-17,https://www.quivad.com/action/norbit
 no,Norbit,NO0010856511,"TWO Sigma Investments, LP",False,0.69,2026-12-04,https://www.quivad.com/action/norbit
 no,Nordic Mining,NO0013162693,Citadel Securities (Europe) Limited,False,0.54,2026-12-15,https://www.quivad.com/action/nordic-mining
+no,Nordic Semiconductor,NO0003055501,Jpmorgan Asset Management (UK) Limited,False,2.72,2026-12-17,https://www.quivad.com/action/nordic-semiconductor
+no,Nordic Semiconductor,NO0003055501,"Columbia Management Investment Advisers, LLC",False,1.02,2026-12-04,https://www.quivad.com/action/nordic-semiconductor
 no,Nordic Semiconductor,NO0003055501,"POINT72 Asset Management, L.P.",False,0.71,2026-12-18,https://www.quivad.com/action/nordic-semiconductor
 no,Norsk Hydro,NO0005052605,Millennium International Management LP,False,0.52,2026-12-21,https://www.quivad.com/action/norsk-hydro
+no,Norwegian AIR Shuttle,NO0010196140,Woodline Partners LP,False,1.1,2026-11-27,https://www.quivad.com/action/norwegian-air-shuttle
 no,Norwegian AIR Shuttle,NO0010196140,"Connor, Clark & Lunn Investment Management LTD.",False,0.8,2026-12-21,https://www.quivad.com/action/norwegian-air-shuttle
+no,Norwegian AIR Shuttle,NO0010196140,Millennium International Management LP,False,0.8,2026-12-17,https://www.quivad.com/action/norwegian-air-shuttle
+no,Norwegian AIR Shuttle,NO0010196140,Jupiter Asset Management Limited,False,0.72,2026-10-22,https://www.quivad.com/action/norwegian-air-shuttle
 no,Okeanis ECO Tankers,MHY641771016,"D. E. Shaw & CO., L.P.",False,0.71,2026-12-17,https://www.quivad.com/action/okeanis-eco-tankers
 no,Orkla,NO0003733800,"Blackrock Advisors, LLC",False,0.6,2026-12-17,https://www.quivad.com/action/orkla
 no,Panoro Energy,NO0010564701,"Worldquant, LLC",False,0.93,2026-12-18,https://www.quivad.com/action/panoro-energy
+no,Panoro Energy,NO0010564701,GSA Capital Partners LLP,False,0.5,2026-12-02,https://www.quivad.com/action/panoro-energy
+no,Photocure,NO0010000045,Citadel Securities (Europe) Limited,False,0.71,2026-12-11,https://www.quivad.com/action/photocure
 no,Photocure,NO0010000045,"Connor, Clark & Lunn Investment Management LTD.",False,0.6,2026-12-14,https://www.quivad.com/action/photocure
 no,Salmar,NO0010310956,Jpmorgan Asset Management (UK) Limited,False,1.0,2026-12-18,https://www.quivad.com/action/salmar
+no,Salmon Evolution ASA,NO0010892094,"Arrowstreet Capital, Limited Partnership",False,1.01,2026-11-04,https://www.quivad.com/action/salmon-evolution-asa
+no,Salmon Evolution ASA,NO0010892094,"TWO Sigma Investments, LP",False,0.8,2026-11-30,https://www.quivad.com/action/salmon-evolution-asa
+no,Salmon Evolution ASA,NO0010892094,GSA Capital Partners LLP,False,0.6,2026-11-27,https://www.quivad.com/action/salmon-evolution-asa
 no,Salmon Evolution ASA,NO0010892094,Citadel Securities (Europe) Limited,False,0.53,2026-12-09,https://www.quivad.com/action/salmon-evolution-asa
 no,Scatec ASA,NO0010715139,Jpmorgan Asset Management (UK) Limited,False,3.7,2026-12-21,https://www.quivad.com/action/scatec-asa
+no,Scatec ASA,NO0010715139,Acadian Asset Management LLC,False,1.01,2026-11-23,https://www.quivad.com/action/scatec-asa
 no,Scatec ASA,NO0010715139,Capital Fund Management,False,1.01,2026-12-21,https://www.quivad.com/action/scatec-asa
+no,Scatec ASA,NO0010715139,Plato Investment Management Limited,False,0.5,2026-12-02,https://www.quivad.com/action/scatec-asa
+no,Scatec ASA,NO0010715139,Systematica Investments Limited,False,0.5,2026-12-09,https://www.quivad.com/action/scatec-asa
+no,TGS ASA,NO0003078800,Capital Fund Management,False,1.09,2026-10-19,https://www.quivad.com/action/tgs-asa
+no,TGS ASA,NO0003078800,Marshall Wace LLP,False,0.79,2026-11-27,https://www.quivad.com/action/tgs-asa
 no,Thor Medical ASA,NO0010597883,"TWO Sigma Investments, LP",False,1.62,2026-12-17,https://www.quivad.com/action/thor-medical-asa
+no,Thor Medical ASA,NO0010597883,GSA Capital Partners LLP,False,0.9,2026-12-10,https://www.quivad.com/action/thor-medical-asa
+no,Tomra Systems,NO0012470089,Jpmorgan Asset Management (UK) Limited,False,1.62,2026-11-24,https://www.quivad.com/action/tomra-systems
+no,Tomra Systems,NO0012470089,Alamut Investment Management LLP,False,0.71,2026-11-03,https://www.quivad.com/action/tomra-systems
+no,Tomra Systems,NO0012470089,"AQR Capital Management, LLC",False,0.59,2026-08-20,https://www.quivad.com/action/tomra-systems
 no,Vend Marketplaces ASA,NO0010736879,Kintbury Capital LLP,False,2.31,2026-12-09,https://www.quivad.com/action/vend-marketplaces-asa
+no,Vend Marketplaces ASA,NO0010736879,"PDT Partners, LLC",False,1.0,2026-10-21,https://www.quivad.com/action/vend-marketplaces-asa
+no,Vend Marketplaces ASA,NO0010736879,Jpmorgan Asset Management (UK) Limited,False,0.6,2026-08-31,https://www.quivad.com/action/vend-marketplaces-asa
+no,Vend Marketplaces ASA,NO0010736879,Pertento Partners LLP,False,0.52,2026-10-12,https://www.quivad.com/action/vend-marketplaces-asa
+no,Vend Marketplaces ASA,NO0010736879,Eleva Capital,False,0.5,2026-09-18,https://www.quivad.com/action/vend-marketplaces-asa
+no,VÅR Energi ASA,NO0011202772,KGH LTD.,False,1.61,2026-11-25,https://www.quivad.com/action/var-energi-asa
+no,Xplora Technologies,NO0010895782,"TWO Sigma Investments, LP",False,0.9,2026-10-07,https://www.quivad.com/action/xplora-technologies
+no,Xplora Technologies,NO0010895782,Liontrust Investment Partners LLP,False,0.7,2026-07-27,https://www.quivad.com/action/xplora-technologies
 no,Xplora Technologies,NO0010895782,Citadel Advisors LLC,False,0.67,2026-12-18,https://www.quivad.com/action/xplora-technologies
+no,Yara International,NO0010208051,"Blackrock Advisors, LLC",False,1.0,2026-12-16,https://www.quivad.com/action/yara-international
 no,Yara International,NO0010208051,Blackrock Financial Management INC.,False,0.6,2026-12-18,https://www.quivad.com/action/yara-international
 no,Zaptec ASA,NO0010713936,Citadel Advisors LLC,False,1.4,2026-12-21,https://www.quivad.com/action/zaptec-asa
 pl,Budimex,PLBUDMX00013,Parvus Asset Management Jersey Limited,False,0.71,2025-09-02,https://www.quivad.com/action/budimex
