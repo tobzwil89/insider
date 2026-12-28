@@ -1736,6 +1736,19 @@ gb,Yougov PLC,GB00B1VQ6H25,,True,1.18,2026-12-16,https://www.quivad.com/action/y
 gb,Young & CO'S Brewery PLC,GB00B2NDK765,,True,0.52,2026-12-15,https://www.quivad.com/action/young-co-s-brewery-plc
 gb,ZIGUP plc,GB00B41H7391,,True,0.73,2026-12-18,https://www.quivad.com/action/zigup-plc
 gb,Zegona Communications plc,GB00BVGBY890,,True,1.33,2026-12-17,https://www.quivad.com/action/zegona-communications-plc
+gr,"Aktor α.ε. συμ/χων, τεχνικων και ενεργειακων εργων",GRS432003028,Qube Research & Technologies Limited,False,0.79,2026-12-17,https://www.quivad.com/action/aktor-a-e-sym-chon-technikon-kai-energeiakon-ergon
+gr,Bally'S Intralot α.ε.,GRS343313003,Qube Research & Technologies Limited,False,0.7,2026-12-08,https://www.quivad.com/action/bally-s-intralot-a-e
+gr,CrediaBank Ανώνυμη Τραπεζική Εταιρεία,GRS001003052,Qube Research & Technologies Limited,False,0.7,2026-11-24,https://www.quivad.com/action/crediabank-anonymi-trapeziki-etaireia
+gr,Lamda Development α.ε.,GRS245213004,Qube Research & Technologies Limited,False,0.59,2026-11-24,https://www.quivad.com/action/lamda-development-a-e
+gr,Metlen Energy & Metals PLC,GB00BTQGS779,AKO Capital LLP,False,1.22,2026-11-24,https://www.quivad.com/action/metlen-energy-metals-plc
+gr,ανωνυμη εταιρεια αδμηε συμμετοχων,GRS518003009,Qube Research & Technologies Limited,False,0.69,2026-11-05,https://www.quivad.com/action/anonymi-etaireia-admie-symmetochon
+gr,γεκ τερνα α.ε.,GRS145003000,Qube Research & Technologies Limited,False,0.62,2026-12-11,https://www.quivad.com/action/gek-terna-a-e
+ie,AIB Group PLC,IE00BF0L3536,Blackrock Advisors LLC,False,0.6,2026-12-03,https://www.quivad.com/action/aib-group-plc
+ie,Bank of Ireland Group PLC,IE00BD1RP616,Blackrock Advisors LLC,False,0.8,2026-12-15,https://www.quivad.com/action/bank-of-ireland-group-plc
+ie,Bank of Ireland Group PLC,IE00BD1RP616,Blackrock Financial Management INC,False,0.51,2026-12-15,https://www.quivad.com/action/bank-of-ireland-group-plc
+ie,Glanbia PLC,IE0000669501,Kintbury Capital LLP,False,1.03,2026-12-10,https://www.quivad.com/action/glanbia-plc
+ie,Glanbia PLC,IE0000669501,Balyasny Asset Management (UK) LLP,False,0.8,2026-12-16,https://www.quivad.com/action/glanbia-plc
+ie,Glanbia PLC,IE0000669501,"Point72 Asset Management, L.P.",False,0.59,2026-12-16,https://www.quivad.com/action/glanbia-plc
 is,Alvotech,LU2458332611,Acasta Partners UK LLP,False,0.5,2026-09-16,https://www.quivad.com/action/alvotech
 is,Alvotech,LU2458332611,Hudson Bay Capital Management LP,False,0.5,2026-09-28,https://www.quivad.com/action/alvotech
 is,Alvotech,LU2458332611,"Two Sigma Investments, LP",False,0.5,2026-10-13,https://www.quivad.com/action/alvotech
@@ -2025,6 +2038,35 @@ no,Xplora Technologies,NO0010895782,Citadel Advisors LLC,False,0.67,2026-12-18,h
 no,Yara International,NO0010208051,"Blackrock Advisors, LLC",False,1.0,2026-12-16,https://www.quivad.com/action/yara-international
 no,Yara International,NO0010208051,Blackrock Financial Management INC.,False,0.6,2026-12-18,https://www.quivad.com/action/yara-international
 no,Zaptec ASA,NO0010713936,Citadel Advisors LLC,False,1.4,2026-12-21,https://www.quivad.com/action/zaptec-asa
+pl,Budimex,PLBUDMX00013,Parvus Asset Management Jersey Limited,False,0.71,2025-09-02,https://www.quivad.com/action/budimex
+pl,Creotech,PLCRTCH00017,Qube Research & Technologies Limited,False,0.69,2026-11-25,https://www.quivad.com/action/creotech
+pl,Crquantum,PLCTHQM00018,"TWO Sigma Investments, LP",False,1.0,2026-12-22,https://www.quivad.com/action/crquantum
+pl,Crquantum,PLCTHQM00018,"Worldquant, LLC",False,0.62,2026-12-22,https://www.quivad.com/action/crquantum
+pl,Crquantum,PLCTHQM00018,GSA Capital Partners LLP,False,0.61,2026-12-14,https://www.quivad.com/action/crquantum
+pl,Cyfrplsat,PLCFRPT00013,Qube Research & Technologies Limited,False,0.51,2026-10-29,https://www.quivad.com/action/cyfrplsat
+pl,Dinopl,PLDINPL00011,Qube Research & Technologies Limited,False,0.99,2026-11-25,https://www.quivad.com/action/dinopl
+pl,Dinopl,PLDINPL00011,"TWO Sigma Investments, LP",False,0.89,2026-11-26,https://www.quivad.com/action/dinopl
+pl,Grupaazoty,PLZATRM00012,富達基金(香港)有限公司,False,0.77,2026-11-27,https://www.quivad.com/action/grupaazoty
+pl,Grupaazoty,PLZATRM00012,"Arrowstreet Capital, Limited Partnership",False,0.6,2026-12-09,https://www.quivad.com/action/grupaazoty
+pl,Grupaazoty,PLZATRM00012,Millennium Capital (Difc) Limited,False,0.52,2026-07-09,https://www.quivad.com/action/grupaazoty
+pl,JSW,PLJSW0000015,"Arrowstreet Capital, Limited Partnership",False,1.21,2026-12-17,https://www.quivad.com/action/jsw
+pl,JSW,PLJSW0000015,Qube Research & Technologies Limited,False,0.99,2026-12-18,https://www.quivad.com/action/jsw
+pl,JSW,PLJSW0000015,"TWO Sigma Investments, LP",False,0.9,2026-11-23,https://www.quivad.com/action/jsw
+pl,Kety,PLKETY000011,"Arrowstreet Capital, Limited Partnership",False,1.2,2026-12-18,https://www.quivad.com/action/kety
+pl,Kety,PLKETY000011,Qube Research & Technologies Limited,False,0.79,2026-12-18,https://www.quivad.com/action/kety
+pl,Kruk,PLKRK0000010,Numeric Investors LLC,False,1.33,2026-12-21,https://www.quivad.com/action/kruk
+pl,Kruk,PLKRK0000010,Qube Research & Technologies Limited,False,0.89,2026-12-21,https://www.quivad.com/action/kruk
+pl,Kruk,PLKRK0000010,"TWO Sigma Investments, LP",False,0.8,2026-12-09,https://www.quivad.com/action/kruk
+pl,Kruk,PLKRK0000010,"Jane Street Group, LLC",False,0.51,2026-12-11,https://www.quivad.com/action/kruk
+pl,Medinice,PLMDNCE00016,GSA Capital Partners LLP,False,0.5,2026-11-18,https://www.quivad.com/action/medinice
+pl,Modivo,PLCCC0000016,Kintbury Capital LLP,False,2.1,2026-12-01,https://www.quivad.com/action/modivo
+pl,Modivo,PLCCC0000016,Eleva Capital SAS,False,1.16,2026-04-21,https://www.quivad.com/action/modivo
+pl,Modivo,PLCCC0000016,Qube Research & Technologies Limited,False,0.88,2026-12-16,https://www.quivad.com/action/modivo
+pl,Modivo,PLCCC0000016,Millennium International Management LP,False,0.6,2026-12-09,https://www.quivad.com/action/modivo
+pl,Scanway,PLSCWAY00018,"TWO Sigma Investments, LP",False,1.35,2026-11-26,https://www.quivad.com/action/scanway
+pl,Scanway,PLSCWAY00018,ActusRayPartners Limited,False,0.91,2026-11-26,https://www.quivad.com/action/scanway
+pl,Scanway,PLSCWAY00018,GSA Capital Partners LLP,False,0.61,2026-12-02,https://www.quivad.com/action/scanway
+pl,XTB,PLXTRDM00011,Kintbury Capital LLP,False,0.71,2026-12-02,https://www.quivad.com/action/xtb
 pt,"Banco Comercial Português, SA",PTBCP0AM0015,"BlackRock Advisors, LLC",False,1.1,2026-12-16,https://www.quivad.com/action/banco-comercial-portugues-sa
 pt,"Banco Comercial Português, SA",PTBCP0AM0015,BlackRock Financial Management Inc.,False,0.9,2026-12-18,https://www.quivad.com/action/banco-comercial-portugues-sa
 pt,"Banco Comercial Português, SA",PTBCP0AM0015,Capital Fund Management,False,0.5,2026-12-04,https://www.quivad.com/action/banco-comercial-portugues-sa
@@ -2067,6 +2109,7 @@ se,Boliden AB,SE0020050417,BlackRock Advisors LLC,False,1.0,2026-12-22,https://w
 se,Boliden AB,SE0020050417,Marshall Wace LLP,False,0.51,2026-12-15,https://www.quivad.com/action/boliden-ab
 se,Bonesupport Holding AB,SE0009858152,Wellington Management International Limited,False,0.62,2026-12-18,https://www.quivad.com/action/bonesupport-holding-ab
 se,Bonesupport Holding AB,SE0009858152,PDT Partners LLC,False,0.58,2026-12-21,https://www.quivad.com/action/bonesupport-holding-ab
+se,Boule Diagnostics AB,SE0011231158,Henrik Fridlund,False,0.63,2026-11-03,https://www.quivad.com/action/boule-diagnostics-ab
 se,Boule Diagnostics AB,SE0011231158,Worldquant LLC,False,0.55,2026-12-21,https://www.quivad.com/action/boule-diagnostics-ab
 se,Camurus AB,SE0007692850,Point72 Asset Management LP,False,0.8,2026-12-21,https://www.quivad.com/action/camurus-ab
 se,Cantargia AB,SE0006371126,GSA Capital Partners LLP,False,1.01,2026-12-17,https://www.quivad.com/action/cantargia-ab
