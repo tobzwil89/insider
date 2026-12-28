@@ -1,4 +1,11 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+mVISE AG,40006218,DE000A41YJ85,Cluster Relations GmbH,in enger Beziehung,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-28,2026-12-22,,2026-12-28 11:22:54,0.0,EUR,0.0,2026-12-28 11:43:38
+mVISE AG,40006218,DE000A41YJ85,"Träumer, Annemarie",in enger Beziehung,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-28,2026-12-22,,2026-12-28 11:22:54,0.0,EUR,0.0,2026-12-28 11:43:38
+mVISE AG,40006218,DE000A41YJ85,EDIT Capital GmbH,in enger Beziehung,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-28,2026-12-22,,2026-12-28 11:22:54,0.0,EUR,0.0,2026-12-28 11:43:38
+mVISE AG,40006218,DE000A41YJ85,"Träumer, Stefan",Aufsichtsrat,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-28,2026-12-22,,2026-12-28 11:22:54,0.0,EUR,0.0,2026-12-28 11:43:38
+mVISE AG,40006218,DE000A41YJ85,catinedo GmbH,in enger Beziehung,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-28,2026-12-22,,2026-12-28 11:22:54,0.0,EUR,0.0,2026-12-28 11:43:38
+mVISE AG,40006218,DE000A41YJ85,Frank Kirkorowicz Zeno Fleck Stefan Träumer GbR,in enger Beziehung,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-28,2026-12-22,,2026-12-28 11:19:36,0.0,EUR,0.0,2026-12-28 11:43:38
+mVISE AG,40006218,DE000A41YJ85,venturecapital.de VC GmbH & Co. KGaA,in enger Beziehung,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-28,2026-12-22,,2026-12-28 11:19:36,0.0,EUR,0.0,2026-12-28 11:43:38
 TIN INN Holding AG,40036367,DE000A40ZTT8,BM Grundbesitz GmbH & Co. KG,in enger Beziehung,Aktie,Kauf,"7,90 EUR","11.850,00 EUR",2026-12-24,2026-12-23,Xetra,2026-12-28 07:46:06,7.9,EUR,11850.0,2026-12-28 08:13:42
 Stabilus SE,40022271,DE000STAB1L8,"Sabet, David",Vorstand,Aktie,Kauf,"16,14 USD","100.875,00 USD",2026-12-25,2026-12-23,Xetra,2026-12-28 07:46:06,16.14,USD,100875.0,2026-12-28 08:13:42
 Netfonds AG,40027511,DE000A4DFAM8,PR Capital Vermögensverwaltung UG (haftungsbeschränkt),in enger Beziehung,Schuldtitel,Kauf,"1.021,00 EUR","51.050,00 EUR",2026-12-23,2026-12-21,Tradegate,2026-12-28 07:46:06,1021.0,EUR,51050.0,2026-12-28 08:13:42
