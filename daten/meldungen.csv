@@ -1,4 +1,7 @@
 emittent,bafin_id,isin,person,position,instrument,art,preis_text,volumen_text,mitteilungsdatum,geschaeftsdatum,ort,aktiviert,preis,waehrung,volumen,erstmals_gesehen
+Meta Wolf AG,40001573,,Avalanche GmbH,in enger Beziehung,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-30,2026-12-24,,2026-12-30 11:40:47,0.0,EUR,0.0,2026-12-30 12:13:46
+Meta Wolf AG,40001573,,"Möser, Sandy",Vorstand,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-30,2026-12-23,,2026-12-30 11:40:47,0.0,EUR,0.0,2026-12-30 12:13:46
+DLB - Anlageservice Aktiengesellschaft,10114360,DE0005540306,"Pichler, Walter",Aufsichtsrat,Aktie,Kauf,"19,90 EUR","7.960,00 EUR",2026-12-30,2026-12-28,Börse Stuttgart,2026-12-30 11:40:47,19.9,EUR,7960.0,2026-12-30 12:13:46
 RC Industrie Immobilien SE,40036494,DE000A41EC29,Readcrest Capital AG,in enger Beziehung,Aktie,Sonstiges,"80,00 EUR","750.000,00 EUR",2026-12-29,2026-12-22,,2026-12-29 15:49:24,80.0,EUR,750000.0,2026-12-29 16:13:45
 Meta Wolf AG,40001573,,LCIHR Unicorn GmbH,in enger Beziehung,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-28,2026-12-22,,2026-12-29 08:45:01,0.0,EUR,0.0,2026-12-29 09:13:47
 Meta Wolf AG,40001573,,CRAR Hermione GmbH,in enger Beziehung,Anderes auf Aktie/schuldtitel bez. FI,Sonstiges,"0,00 EUR","0,00 EUR",2026-12-28,2026-12-22,,2026-12-29 08:45:01,0.0,EUR,0.0,2026-12-29 09:13:47
